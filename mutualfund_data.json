@@ -1,0 +1,3588 @@
+{
+    "scrape_date": "2025-10-29T06:09:41.589410",
+    "source_url": "https://www.infovesta.com/index/mutualfund/PT/2?_=1761692977906",
+    "mutual_funds": [
+        {
+            "name": "AXA Bond Income Kelas A",
+            "nabup": "1059.6271",
+            "scoringthreeyear": "",
+            "oneday": "-0.0298",
+            "onemonth": "1.7466",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "AXA Bond Income Kelas O",
+            "nabup": "2256.6328",
+            "scoringthreeyear": "",
+            "oneday": "-0.0297",
+            "onemonth": "2.2472",
+            "oneyear": "9.7477",
+            "threeyear": "24.6688"
+        },
+        {
+            "name": "AXA Obligasi Dollar",
+            "nabup": "2.0212",
+            "scoringthreeyear": "",
+            "oneday": "0.2082",
+            "onemonth": "1.7212",
+            "oneyear": "6.84",
+            "threeyear": "19.9668"
+        },
+        {
+            "name": "Allianz Fixed Income Fund 2",
+            "nabup": "1739.0702",
+            "scoringthreeyear": "",
+            "oneday": "-0.0058",
+            "onemonth": "2.7011",
+            "oneyear": "10.4809",
+            "threeyear": "26.5598"
+        },
+        {
+            "name": "Allianz USD Fixed Income Fund Kelas A",
+            "nabup": "1.0865",
+            "scoringthreeyear": "",
+            "oneday": "0.0092",
+            "onemonth": "0.2584",
+            "oneyear": "3.486",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Allianz USD Fixed Income Fund Kelas B1",
+            "nabup": "1.0979",
+            "scoringthreeyear": "",
+            "oneday": "0.0182",
+            "onemonth": "0.3748",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Allianz USD Fixed Income Fund Kelas B2",
+            "nabup": "1.0869",
+            "scoringthreeyear": "",
+            "oneday": "0.0184",
+            "onemonth": "0.0",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Anargya Supergrowth",
+            "nabup": "1284.8392",
+            "scoringthreeyear": "",
+            "oneday": "0.0328",
+            "onemonth": "1.7659",
+            "oneyear": "10.2028",
+            "threeyear": "32.1773"
+        },
+        {
+            "name": "Ashmore Dana Obligasi Nusantara Kelas A",
+            "nabup": "1560.69",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "3.38",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Ashmore Dana Obligasi Nusantara Kelas A - Total Return*",
+            "nabup": "2038.92679",
+            "scoringthreeyear": "",
+            "oneday": "-0.0487",
+            "onemonth": "3.3984",
+            "oneyear": "10.5931",
+            "threeyear": "24.7834"
+        },
+        {
+            "name": "Ashmore Dana Obligasi Providentia Nusantara",
+            "nabup": "1067.09",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.78",
+            "oneyear": "7.21",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Ashmore Dana Obligasi Providentia Nusantara - Total Return*",
+            "nabup": "1186.60798",
+            "scoringthreeyear": "",
+            "oneday": "-0.0178",
+            "onemonth": "2.7817",
+            "oneyear": "7.4054",
+            "threeyear": "18.6531"
+        },
+        {
+            "name": "Ashmore Dana Obligasi Unggulan Nusantara Kelas A",
+            "nabup": "1072.61",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.75",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Ashmore Dana Obligasi Unggulan Nusantara Kelas A - Total Return*",
+            "nabup": "1497.60437",
+            "scoringthreeyear": "",
+            "oneday": "0.0522",
+            "onemonth": "0.7499",
+            "oneyear": "8.4416",
+            "threeyear": "18.8674"
+        },
+        {
+            "name": "Ashmore Dana Obligasi Unggulan Nusantara Kelas B",
+            "nabup": "1031.74",
+            "scoringthreeyear": "",
+            "oneday": "0.0524",
+            "onemonth": "0.7529",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Ashmore Dana USD Fixed Income",
+            "nabup": "0.9798",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.62",
+            "oneyear": "4.49",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Ashmore Dana USD Fixed Income - Total Return*",
+            "nabup": "1.0225",
+            "scoringthreeyear": "",
+            "oneday": "0.0411",
+            "onemonth": "0.2254",
+            "oneyear": "2.8774",
+            "threeyear": "7.9384"
+        },
+        {
+            "name": "Ashmore Dana USD Nusantara",
+            "nabup": "1.2912",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.96",
+            "oneyear": "6.19",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Ashmore Dana USD Nusantara - Total Return*",
+            "nabup": "1.49974",
+            "scoringthreeyear": "",
+            "oneday": "0.248",
+            "onemonth": "1.9579",
+            "oneyear": "6.3946",
+            "threeyear": "24.82"
+        },
+        {
+            "name": "Avrist Ada Obligasi Berlian",
+            "nabup": "1098.12",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.69",
+            "oneyear": "7.65",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Avrist Ada Obligasi Berlian - Total Return*",
+            "nabup": "1475.08242967",
+            "scoringthreeyear": "",
+            "oneday": "-0.051",
+            "onemonth": "1.8013",
+            "oneyear": "9.4538",
+            "threeyear": "25.4786"
+        },
+        {
+            "name": "Avrist Bond Fund",
+            "nabup": "1461.61",
+            "scoringthreeyear": "",
+            "oneday": "-0.0103",
+            "onemonth": "1.8033",
+            "oneyear": "9.9178",
+            "threeyear": "24.6512"
+        },
+        {
+            "name": "Avrist Dana Obligasi Sejahtera",
+            "nabup": "1073.26",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.53",
+            "oneyear": "7.92",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Avrist Dana Obligasi Sejahtera - Total Return*",
+            "nabup": "1739.49973978",
+            "scoringthreeyear": "",
+            "oneday": "0.0084",
+            "onemonth": "0.6276",
+            "oneyear": "8.7752",
+            "threeyear": "23.7686"
+        },
+        {
+            "name": "Avrist Emerald Stable Fund",
+            "nabup": "1161.27",
+            "scoringthreeyear": "",
+            "oneday": "0.0215",
+            "onemonth": "0.9238",
+            "oneyear": "10.0542",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Avrist Pendidikan Solotech Kelas Gold",
+            "nabup": "923.02",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.0",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Avrist Pendidikan Solotech Kelas Platinum",
+            "nabup": "1000.36",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.0",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Avrist Pendidikan Solotech Kelas Silver",
+            "nabup": "1103.15",
+            "scoringthreeyear": "",
+            "oneday": "0.0082",
+            "onemonth": "0.9674",
+            "oneyear": "8.8112",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Avrist Prime Bond Fund",
+            "nabup": "1992.06",
+            "scoringthreeyear": "",
+            "oneday": "-0.0256",
+            "onemonth": "2.3969",
+            "oneyear": "9.5116",
+            "threeyear": "24.2111"
+        },
+        {
+            "name": "Avrist Prime Income Fund",
+            "nabup": "1083.72",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.5",
+            "oneyear": "2.65",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Avrist Prime Income Fund - Total Return*",
+            "nabup": "2350.03589752",
+            "scoringthreeyear": "",
+            "oneday": "0.0083",
+            "onemonth": "1.0152",
+            "oneyear": "8.4486",
+            "threeyear": "24.8801"
+        },
+        {
+            "name": "Avrist Sukuk Income Fund",
+            "nabup": "1082.48",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.9",
+            "oneyear": "3.41",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Avrist Sukuk Income Fund - Total Return*",
+            "nabup": "1759.18801602",
+            "scoringthreeyear": "",
+            "oneday": "0.0462",
+            "onemonth": "2.3971",
+            "oneyear": "9.0016",
+            "threeyear": "22.0388"
+        },
+        {
+            "name": "BMI Indo Obligasi Mantap",
+            "nabup": "1243.2924",
+            "scoringthreeyear": "",
+            "oneday": "0.0301",
+            "onemonth": "1.258",
+            "oneyear": "8.41",
+            "threeyear": "21.1125"
+        },
+        {
+            "name": "BNI AM Dana Pendapatan Tetap Makara Investasi",
+            "nabup": "1293.846",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.72",
+            "oneyear": "8.74",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNI AM Teakwood Kelas I1",
+            "nabup": "1033.18",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.85",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNI AM Teakwood Kelas Unpad Idaman",
+            "nabup": "1040.21",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.74",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNI-AM Dana Dompet Dhuafa",
+            "nabup": "4086.8543",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.0",
+            "oneyear": "7.15",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNI-AM Dana Pendapatan Tetap",
+            "nabup": "1684.0069",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.74",
+            "oneyear": "10.99",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNI-AM Dana Pendapatan Tetap Kastara",
+            "nabup": "1260.5204",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.94",
+            "oneyear": "10.28",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNI-AM Dana Pendapatan Tetap Manggala Kelas A",
+            "nabup": "1147.2766",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.74",
+            "oneyear": "9.86",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNI-AM Dana Pendapatan Tetap Manggala Kelas I1",
+            "nabup": "1061.6075",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.71",
+            "oneyear": "9.71",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNI-AM Dana Pendapatan Tetap Syariah Ardhani",
+            "nabup": "1649.13",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.27",
+            "oneyear": "7.42",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNI-AM Dana Prioritas",
+            "nabup": "1412.09",
+            "scoringthreeyear": "",
+            "oneday": "0.0014",
+            "onemonth": "1.5936",
+            "oneyear": "7.5739",
+            "threeyear": "20.3735"
+        },
+        {
+            "name": "BNI-AM Prioritas Bougenville",
+            "nabup": "1228.3764",
+            "scoringthreeyear": "",
+            "oneday": "0.0188",
+            "onemonth": "1.5902",
+            "oneyear": "9.2779",
+            "threeyear": "24.5658"
+        },
+        {
+            "name": "BNI-AM Quality Long Duration Fund",
+            "nabup": "1717.76",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.32",
+            "oneyear": "7.98",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNI-AM Teakwood Kelas R1",
+            "nabup": "1033.26",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.72",
+            "oneyear": "7.99",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNI-AM Utama",
+            "nabup": "1429.98",
+            "scoringthreeyear": "",
+            "oneday": "0.0392",
+            "onemonth": "2.3974",
+            "oneyear": "10.2248",
+            "threeyear": "27.456"
+        },
+        {
+            "name": "BNP Paribas Obligasi Berlian",
+            "nabup": "1050.06",
+            "scoringthreeyear": "",
+            "oneday": "0.0133",
+            "onemonth": "1.459",
+            "oneyear": "1.8339",
+            "threeyear": "2.1022"
+        },
+        {
+            "name": "BNP Paribas Obligasi Cemerlang",
+            "nabup": "1127.18",
+            "scoringthreeyear": "",
+            "oneday": "-0.0106",
+            "onemonth": "1.7393",
+            "oneyear": "4.6262",
+            "threeyear": "7.6241"
+        },
+        {
+            "name": "BNP Paribas Obligasi Kejora",
+            "nabup": "1092.61",
+            "scoringthreeyear": "",
+            "oneday": "-0.0165",
+            "onemonth": "2.2019",
+            "oneyear": "5.9871",
+            "threeyear": "11.9764"
+        },
+        {
+            "name": "BNP Paribas Omega",
+            "nabup": "1969.12",
+            "scoringthreeyear": "",
+            "oneday": "0.0483",
+            "onemonth": "0.8177",
+            "oneyear": "7.1129",
+            "threeyear": "18.4761"
+        },
+        {
+            "name": "BNP Paribas Prima II Kelas DR1",
+            "nabup": "1021.3",
+            "scoringthreeyear": "",
+            "oneday": "-0.0157",
+            "onemonth": "1.532",
+            "oneyear": "3.2419",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNP Paribas Prima II Kelas IK1",
+            "nabup": "1263.93",
+            "scoringthreeyear": "",
+            "oneday": "-0.015",
+            "onemonth": "2.2117",
+            "oneyear": "9.1382",
+            "threeyear": "24.1435"
+        },
+        {
+            "name": "BNP Paribas Prima II Kelas RK1",
+            "nabup": "3346.93",
+            "scoringthreeyear": "",
+            "oneday": "-0.0158",
+            "onemonth": "2.1679",
+            "oneyear": "8.5929",
+            "threeyear": "22.2944"
+        },
+        {
+            "name": "BNP Paribas Prima USD Kelas Income",
+            "nabup": "1.0388",
+            "scoringthreeyear": "",
+            "oneday": "0.1832",
+            "onemonth": "1.3562",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BNP Paribas Prima USD Kelas RK1",
+            "nabup": "1.372",
+            "scoringthreeyear": "",
+            "oneday": "0.1825",
+            "onemonth": "1.3668",
+            "oneyear": "5.6278",
+            "threeyear": "18.562"
+        },
+        {
+            "name": "BNP Paribas Proxima",
+            "nabup": "2335.8",
+            "scoringthreeyear": "",
+            "oneday": "-0.0372",
+            "onemonth": "2.5175",
+            "oneyear": "10.9818",
+            "threeyear": "29.0383"
+        },
+        {
+            "name": "BRI Brawijaya Abadi Pendapatan Tetap",
+            "nabup": "1522.727",
+            "scoringthreeyear": "",
+            "oneday": "-0.0489",
+            "onemonth": "3.0827",
+            "oneyear": "11.919",
+            "threeyear": "27.874"
+        },
+        {
+            "name": "BRI Gebyar Indonesia II",
+            "nabup": "3200.4356",
+            "scoringthreeyear": "",
+            "oneday": "-0.0405",
+            "onemonth": "3.7812",
+            "oneyear": "10.8447",
+            "threeyear": "27.3483"
+        },
+        {
+            "name": "BRI Melati Obligasi Negara Indonesia",
+            "nabup": "1022.3421",
+            "scoringthreeyear": "",
+            "oneday": "-0.0645",
+            "onemonth": "0.777",
+            "oneyear": "2.9089",
+            "threeyear": "7.8222"
+        },
+        {
+            "name": "BRI Melati Pendapatan Tetap Multi Plus",
+            "nabup": "1718.3881",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.1",
+            "oneyear": "8.03",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BRI Melati Pendapatan Tetap Multi Plus - Total Return*",
+            "nabup": "2069.91",
+            "scoringthreeyear": "",
+            "oneday": "-0.0251",
+            "onemonth": "2.1013",
+            "oneyear": "8.0267",
+            "threeyear": "22.0631"
+        },
+        {
+            "name": "BRI Melati Pendapatan Tetap Utama",
+            "nabup": "1027.7716",
+            "scoringthreeyear": "",
+            "oneday": "0.0045",
+            "onemonth": "0.3256",
+            "oneyear": "3.224",
+            "threeyear": "0.5576"
+        },
+        {
+            "name": "BRI Melati Pendapatan Utama",
+            "nabup": "2039.3505",
+            "scoringthreeyear": "",
+            "oneday": "0.0117",
+            "onemonth": "1.7726",
+            "oneyear": "8.9436",
+            "threeyear": "20.9887"
+        },
+        {
+            "name": "BRI Melati Pendapatan Utama II",
+            "nabup": "1553.5569",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "3.12",
+            "oneyear": "11.03",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BRI Melati Pendapatan Utama II - Total Return*",
+            "nabup": "2188.7952",
+            "scoringthreeyear": "",
+            "oneday": "-0.007",
+            "onemonth": "3.119",
+            "oneyear": "7.3015",
+            "threeyear": "24.2847"
+        },
+        {
+            "name": "BRI Melati Premium Dollar",
+            "nabup": "1.473015",
+            "scoringthreeyear": "",
+            "oneday": "0.2701",
+            "onemonth": "1.4952",
+            "oneyear": "5.3324",
+            "threeyear": "13.2643"
+        },
+        {
+            "name": "BRI Pendapatan Prima Plus",
+            "nabup": "1910.2228",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.96",
+            "oneyear": "9.61",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "BRI Pendapatan Prima Plus - Total Return*",
+            "nabup": "2472.41",
+            "scoringthreeyear": "",
+            "oneday": "-0.0291",
+            "onemonth": "2.4294",
+            "oneyear": "9.4147",
+            "threeyear": "23.7973"
+        },
+        {
+            "name": "BRI Pendapatan Tetap Indonesia Sehat",
+            "nabup": "1837.6716",
+            "scoringthreeyear": "",
+            "oneday": "-0.0116",
+            "onemonth": "2.7781",
+            "oneyear": "10.3492",
+            "threeyear": "27.9877"
+        },
+        {
+            "name": "Bahana Apex Fixed Income Fund",
+            "nabup": "1061.25",
+            "scoringthreeyear": "",
+            "oneday": "0.0311",
+            "onemonth": "2.0521",
+            "oneyear": "7.7466",
+            "threeyear": "11.8141"
+        },
+        {
+            "name": "Bahana Income Stream",
+            "nabup": "1513.783",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.96",
+            "oneyear": "11.55",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Bahana Income Stream - Total Return*",
+            "nabup": "2007.63761451",
+            "scoringthreeyear": "",
+            "oneday": "-0.0022",
+            "onemonth": "1.4682",
+            "oneyear": "6.3804",
+            "threeyear": "15.1645"
+        },
+        {
+            "name": "Bahana Mes Syariah Fund Kelas A",
+            "nabup": "1149.54",
+            "scoringthreeyear": "",
+            "oneday": "0.054",
+            "onemonth": "1.2053",
+            "oneyear": "5.6184",
+            "threeyear": "16.8636"
+        },
+        {
+            "name": "Bahana Mes Syariah Fund Kelas D",
+            "nabup": "1065.16",
+            "scoringthreeyear": "",
+            "oneday": "0.0545",
+            "onemonth": "1.2057",
+            "oneyear": "2.5869",
+            "threeyear": "7.5604"
+        },
+        {
+            "name": "Bahana Mes Syariah Fund Kelas G",
+            "nabup": "1602.29",
+            "scoringthreeyear": "",
+            "oneday": "0.0562",
+            "onemonth": "1.2224",
+            "oneyear": "5.2248",
+            "threeyear": "15.9357"
+        },
+        {
+            "name": "Bahana Mes Syariah Fund Kelas I",
+            "nabup": "1047.44",
+            "scoringthreeyear": "",
+            "oneday": "0.0544",
+            "onemonth": "0.924",
+            "oneyear": "2.332",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Bahana Mes Syariah Fund Kelas O",
+            "nabup": "1169.64",
+            "scoringthreeyear": "",
+            "oneday": "0.0547",
+            "onemonth": "1.2062",
+            "oneyear": "5.6356",
+            "threeyear": "16.8798"
+        },
+        {
+            "name": "Bahana Mes Syariah Fund Kelas T",
+            "nabup": "1240.7",
+            "scoringthreeyear": "",
+            "oneday": "0.0605",
+            "onemonth": "1.4025",
+            "oneyear": "8.0081",
+            "threeyear": "24.2066"
+        },
+        {
+            "name": "Bahana Obligasi Ganesha Kelas D",
+            "nabup": "1035.13",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.61",
+            "oneyear": "8.62",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Bahana Obligasi Ganesha Kelas D - Total Return*",
+            "nabup": "1280.76520378",
+            "scoringthreeyear": "",
+            "oneday": "0.029",
+            "onemonth": "0.6131",
+            "oneyear": "8.3905",
+            "threeyear": "20.2016"
+        },
+        {
+            "name": "Bahana Obligasi Ganesha Kelas G",
+            "nabup": "4730.76",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.61",
+            "oneyear": "8.82",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Bahana Obligasi Ganesha Kelas G - Total Return*",
+            "nabup": "4827.57191527",
+            "scoringthreeyear": "",
+            "oneday": "0.0283",
+            "onemonth": "0.6099",
+            "oneyear": "8.8576",
+            "threeyear": "20.7186"
+        },
+        {
+            "name": "Bahana Obligasi Ganesha Kelas I",
+            "nabup": "1086.25",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.73",
+            "oneyear": "10.39",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Bahana Obligasi Ganesha Kelas I - Total Return*",
+            "nabup": "1260.011076",
+            "scoringthreeyear": "",
+            "oneday": "0.0332",
+            "onemonth": "0.7304",
+            "oneyear": "10.1643",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Bahana Obligasi Kehati Lestari Kelas G",
+            "nabup": "3022.08",
+            "scoringthreeyear": "",
+            "oneday": "0.0328",
+            "onemonth": "1.7539",
+            "oneyear": "9.0075",
+            "threeyear": "22.4535"
+        },
+        {
+            "name": "Bahana Pendapatan Tetap Abadi 2",
+            "nabup": "2865.41",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.67",
+            "oneyear": "9.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Bahana Pendapatan Tetap Abadi 2 - Total Return*",
+            "nabup": "3882.33348198",
+            "scoringthreeyear": "",
+            "oneday": "0.01",
+            "onemonth": "1.2347",
+            "oneyear": "6.4932",
+            "threeyear": "18.4217"
+        },
+        {
+            "name": "Bahana Pendapatan Tetap Makara Prima Kelas D",
+            "nabup": "1048.6414",
+            "scoringthreeyear": "",
+            "oneday": "0.014",
+            "onemonth": "0.4305",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Bahana Pendapatan Tetap Makara Prima Kelas G",
+            "nabup": "3594.8676",
+            "scoringthreeyear": "",
+            "oneday": "0.0102",
+            "onemonth": "0.3085",
+            "oneyear": "8.6164",
+            "threeyear": "21.0465"
+        },
+        {
+            "name": "Bahana Pendapatan Tetap Makara Prima Kelas I",
+            "nabup": "1271.5828",
+            "scoringthreeyear": "",
+            "oneday": "0.0138",
+            "onemonth": "0.4284",
+            "oneyear": "10.457",
+            "threeyear": "27.6523"
+        },
+        {
+            "name": "Bahana Pendapatan Tetap Regular",
+            "nabup": "1017.68",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.76",
+            "oneyear": "3.69",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Bahana Pendapatan Tetap Regular - Total Return*",
+            "nabup": "1403.19483553",
+            "scoringthreeyear": "",
+            "oneday": "-0.0185",
+            "onemonth": "0.5525",
+            "oneyear": "3.4245",
+            "threeyear": "10.2287"
+        },
+        {
+            "name": "Bahana Pendapatan Tetap Syariah Generasi Gemilang",
+            "nabup": "1644.03",
+            "scoringthreeyear": "",
+            "oneday": "0.017",
+            "onemonth": "0.4491",
+            "oneyear": "11.3178",
+            "threeyear": "22.3055"
+        },
+        {
+            "name": "Bahana Pendapatan Tetap Utama",
+            "nabup": "1028.72",
+            "scoringthreeyear": "",
+            "oneday": "-0.0253",
+            "onemonth": "1.7215",
+            "oneyear": "2.6851",
+            "threeyear": "2.3806"
+        },
+        {
+            "name": "Bahana Pendapatan Tetap Utama 2",
+            "nabup": "6910.23",
+            "scoringthreeyear": "",
+            "oneday": "-0.0218",
+            "onemonth": "1.7527",
+            "oneyear": "9.9968",
+            "threeyear": "21.9467"
+        },
+        {
+            "name": "Bahana Premier Fixed Income Fund",
+            "nabup": "1448.91",
+            "scoringthreeyear": "",
+            "oneday": "-0.0235",
+            "onemonth": "2.4175",
+            "oneyear": "10.7103",
+            "threeyear": "28.8928"
+        },
+        {
+            "name": "Bahana Prime Income Fund",
+            "nabup": "2568.78",
+            "scoringthreeyear": "",
+            "oneday": "0.0288",
+            "onemonth": "3.0108",
+            "oneyear": "10.7686",
+            "threeyear": "31.4633"
+        },
+        {
+            "name": "Bahana Progressive Income Fund Kelas G",
+            "nabup": "2113.91",
+            "scoringthreeyear": "",
+            "oneday": "0.0284",
+            "onemonth": "1.8467",
+            "oneyear": "10.8332",
+            "threeyear": "27.1624"
+        },
+        {
+            "name": "Bahana Provident Fund",
+            "nabup": "1899.461",
+            "scoringthreeyear": "",
+            "oneday": "-0.0048",
+            "onemonth": "0.6311",
+            "oneyear": "7.6429",
+            "threeyear": "19.7589"
+        },
+        {
+            "name": "Bahana Regular Income Fund",
+            "nabup": "1096.05",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.47",
+            "oneyear": "2.69",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Bahana Regular Income Fund - Total Return*",
+            "nabup": "1656.31124859",
+            "scoringthreeyear": "",
+            "oneday": "-0.0036",
+            "onemonth": "0.3131",
+            "oneyear": "2.4138",
+            "threeyear": "6.6141"
+        },
+        {
+            "name": "Bahana Sukuk Syariah",
+            "nabup": "2005.63",
+            "scoringthreeyear": "",
+            "oneday": "0.002",
+            "onemonth": "0.3528",
+            "oneyear": "13.6231",
+            "threeyear": "26.1863"
+        },
+        {
+            "name": "Bahana USD Fixed Income Kelas I",
+            "nabup": "1.10308",
+            "scoringthreeyear": "",
+            "oneday": "0.2253",
+            "onemonth": "1.4625",
+            "oneyear": "5.5084",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Bahana USD Nadhira Sukuk Kelas G",
+            "nabup": "1.027158",
+            "scoringthreeyear": "",
+            "oneday": "0.0946",
+            "onemonth": "0.8321",
+            "oneyear": "2.8894",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Batavia Dana Obligasi Cemerlang",
+            "nabup": "1509.6363",
+            "scoringthreeyear": "",
+            "oneday": "-0.0048",
+            "onemonth": "2.6896",
+            "oneyear": "5.5752",
+            "threeyear": "8.2734"
+        },
+        {
+            "name": "Batavia Dana Obligasi Optimal",
+            "nabup": "2222.29",
+            "scoringthreeyear": "",
+            "oneday": "-0.0643",
+            "onemonth": "0.8454",
+            "oneyear": "7.5295",
+            "threeyear": "23.3242"
+        },
+        {
+            "name": "Batavia Dana Obligasi Plus",
+            "nabup": "2257.15",
+            "scoringthreeyear": "",
+            "oneday": "-0.0044",
+            "onemonth": "2.5315",
+            "oneyear": "10.8522",
+            "threeyear": "28.7703"
+        },
+        {
+            "name": "Batavia Dana Obligasi Sejahtera",
+            "nabup": "978.08",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.05",
+            "oneyear": "8.74",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Batavia Dana Obligasi Ultima",
+            "nabup": "3004.95",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.06",
+            "oneyear": "7.26",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Batavia Dana Obligasi Ultima - Total Return*",
+            "nabup": "3454.71",
+            "scoringthreeyear": "",
+            "oneday": "0.0038",
+            "onemonth": "0.9276",
+            "oneyear": "6.4993",
+            "threeyear": "16.2337"
+        },
+        {
+            "name": "Batavia Obligasi Berkembang",
+            "nabup": "1044.1703",
+            "scoringthreeyear": "",
+            "oneday": "-0.0454",
+            "onemonth": "2.3138",
+            "oneyear": "4.3569",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Batavia Obligasi Bertumbuh",
+            "nabup": "1631.5695",
+            "scoringthreeyear": "",
+            "oneday": "-5.0E-4",
+            "onemonth": "-0.8345",
+            "oneyear": "2.6776",
+            "threeyear": "16.8122"
+        },
+        {
+            "name": "Batavia Obligasi Negara Indonesia",
+            "nabup": "1236.61",
+            "scoringthreeyear": "",
+            "oneday": "0.0081",
+            "onemonth": "2.5313",
+            "oneyear": "9.037",
+            "threeyear": "25.5582"
+        },
+        {
+            "name": "Batavia Obligasi Utama",
+            "nabup": "1897.51",
+            "scoringthreeyear": "",
+            "oneday": "-0.0364",
+            "onemonth": "2.1595",
+            "oneyear": "10.278",
+            "threeyear": "25.9139"
+        },
+        {
+            "name": "Batavia Pendapatan Tetap Optimal Syariah",
+            "nabup": "1094.81",
+            "scoringthreeyear": "",
+            "oneday": "0.0393",
+            "onemonth": "1.9595",
+            "oneyear": "7.3648",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Batavia Pendapatan Tetap Utama Syariah",
+            "nabup": "1845.1392",
+            "scoringthreeyear": "",
+            "oneday": "-7.0E-4",
+            "onemonth": "-0.0728",
+            "oneyear": "1.4885",
+            "threeyear": "12.0689"
+        },
+        {
+            "name": "Batavia Pesona Obligasi",
+            "nabup": "964.8695",
+            "scoringthreeyear": "",
+            "oneday": "-0.0035",
+            "onemonth": "1.2949",
+            "oneyear": "4.0515",
+            "threeyear": "4.568"
+        },
+        {
+            "name": "Batavia Prima Obligasi",
+            "nabup": "1194.7973",
+            "scoringthreeyear": "",
+            "oneday": "-0.0079",
+            "onemonth": "0.7592",
+            "oneyear": "2.9879",
+            "threeyear": "-0.1551"
+        },
+        {
+            "name": "Batavia USD Bond Fund",
+            "nabup": "1.0706",
+            "scoringthreeyear": "",
+            "oneday": "0.0654",
+            "onemonth": "0.6392",
+            "oneyear": "2.8434",
+            "threeyear": "7.0065"
+        },
+        {
+            "name": "Capital Fixed Income Fund",
+            "nabup": "2007.4014",
+            "scoringthreeyear": "",
+            "oneday": "0.1123",
+            "onemonth": "0.6183",
+            "oneyear": "9.3045",
+            "threeyear": "28.2086"
+        },
+        {
+            "name": "Capital Regular Income Fund",
+            "nabup": "1085.7327",
+            "scoringthreeyear": "",
+            "oneday": "0.0156",
+            "onemonth": "0.6808",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Capital Sharia Fixed Income",
+            "nabup": "1172.4377",
+            "scoringthreeyear": "",
+            "oneday": "0.017",
+            "onemonth": "0.6311",
+            "oneyear": "8.7157",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Cipta Bond",
+            "nabup": "1942.17",
+            "scoringthreeyear": "",
+            "oneday": "0.0799",
+            "onemonth": "1.9978",
+            "oneyear": "7.7254",
+            "threeyear": "19.9515"
+        },
+        {
+            "name": "Cipta Obligasi Prima",
+            "nabup": "1060.21",
+            "scoringthreeyear": "",
+            "oneday": "0.0387",
+            "onemonth": "1.9894",
+            "oneyear": "2.2757",
+            "threeyear": "2.7783"
+        },
+        {
+            "name": "Cipta Obligasi Unggulan",
+            "nabup": "1055.73",
+            "scoringthreeyear": "",
+            "oneday": "-0.0019",
+            "onemonth": "-0.0814",
+            "oneyear": "4.7933",
+            "threeyear": "6.4856"
+        },
+        {
+            "name": "Dana Obligasi Stabil",
+            "nabup": "7042.2108",
+            "scoringthreeyear": "",
+            "oneday": "-0.0329",
+            "onemonth": "0.9361",
+            "oneyear": "8.5131",
+            "threeyear": "23.9116"
+        },
+        {
+            "name": "Dana Pasti",
+            "nabup": "5519.89",
+            "scoringthreeyear": "",
+            "oneday": "0.0013",
+            "onemonth": "0.1177",
+            "oneyear": "2.6051",
+            "threeyear": "2.4129"
+        },
+        {
+            "name": "Dana Premier",
+            "nabup": "3829.18",
+            "scoringthreeyear": "",
+            "oneday": "0.012",
+            "onemonth": "0.3785",
+            "oneyear": "4.3567",
+            "threeyear": "13.8238"
+        },
+        {
+            "name": "Danakita Obligasi Negara",
+            "nabup": "1197.36",
+            "scoringthreeyear": "",
+            "oneday": "0.0209",
+            "onemonth": "1.0089",
+            "oneyear": "7.6279",
+            "threeyear": "20.5169"
+        },
+        {
+            "name": "Danamas Dollar",
+            "nabup": "2.172043",
+            "scoringthreeyear": "",
+            "oneday": "0.011",
+            "onemonth": "0.3514",
+            "oneyear": "4.1572",
+            "threeyear": "11.522"
+        },
+        {
+            "name": "Danamas Pasti",
+            "nabup": "5166.9881",
+            "scoringthreeyear": "",
+            "oneday": "0.0146",
+            "onemonth": "0.5115",
+            "oneyear": "7.6645",
+            "threeyear": "19.5738"
+        },
+        {
+            "name": "Danamas Stabil",
+            "nabup": "5095.8673",
+            "scoringthreeyear": "",
+            "oneday": "0.0151",
+            "onemonth": "0.7296",
+            "oneyear": "7.1014",
+            "threeyear": "19.5113"
+        },
+        {
+            "name": "Demina Fixed Income Fund",
+            "nabup": "1519.52",
+            "scoringthreeyear": "",
+            "oneday": "-0.0388",
+            "onemonth": "3.4426",
+            "oneyear": "2.9848",
+            "threeyear": "15.3345"
+        },
+        {
+            "name": "Eastspring IDR Fixed Income Fund Kelas A",
+            "nabup": "1888.63",
+            "scoringthreeyear": "",
+            "oneday": "-0.0048",
+            "onemonth": "2.1737",
+            "oneyear": "9.1113",
+            "threeyear": "22.8833"
+        },
+        {
+            "name": "Eastspring IDR Fixed Income Fund Kelas B",
+            "nabup": "1500.23",
+            "scoringthreeyear": "",
+            "oneday": "-7.0E-4",
+            "onemonth": "2.3042",
+            "oneyear": "10.7017",
+            "threeyear": "28.3542"
+        },
+        {
+            "name": "Eastspring IDR Fixed Income Fund Kelas C",
+            "nabup": "1106.62",
+            "scoringthreeyear": "",
+            "oneday": "-0.0018",
+            "onemonth": "2.2707",
+            "oneyear": "10.309",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Eastspring Investments IDR High Grade Kelas A",
+            "nabup": "1709.51",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.99",
+            "oneyear": "9.46",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Eastspring Investments IDR High Grade Kelas A - Total Return*",
+            "nabup": "1858.00395153",
+            "scoringthreeyear": "",
+            "oneday": "0.0064",
+            "onemonth": "1.9944",
+            "oneyear": "9.7833",
+            "threeyear": "25.4289"
+        },
+        {
+            "name": "Eastspring Investments IDR High Grade Kelas C",
+            "nabup": "1001.7",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.0",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Eastspring Investments IDR High Grade Kelas C - Total Return*",
+            "nabup": "1007.5143882",
+            "scoringthreeyear": "",
+            "oneday": "0.009",
+            "onemonth": "0.0",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Eastspring Investments Yield Discovery Kelas A",
+            "nabup": "1682.74",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.09",
+            "oneyear": "8.33",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Eastspring Investments Yield Discovery Kelas A - Total Return*",
+            "nabup": "1964.2148654",
+            "scoringthreeyear": "",
+            "oneday": "0.0226",
+            "onemonth": "1.0864",
+            "oneyear": "8.4882",
+            "threeyear": "17.8863"
+        },
+        {
+            "name": "Eastspring Syariah Fixed Income Amanah Kelas A",
+            "nabup": "1593.94",
+            "scoringthreeyear": "",
+            "oneday": "0.0923",
+            "onemonth": "2.2215",
+            "oneyear": "8.0169",
+            "threeyear": "18.1265"
+        },
+        {
+            "name": "Eastspring Syariah Fixed Income Amanah Kelas B",
+            "nabup": "1483.06",
+            "scoringthreeyear": "",
+            "oneday": "0.0965",
+            "onemonth": "2.3499",
+            "oneyear": "9.5755",
+            "threeyear": "23.3191"
+        },
+        {
+            "name": "Eastspring Syariah Fixed Income USD Kelas A",
+            "nabup": "0.977644",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.49",
+            "oneyear": "2.89",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Eastspring Syariah Fixed Income USD Kelas A - Total Return*",
+            "nabup": "0.99749233",
+            "scoringthreeyear": "",
+            "oneday": "0.049",
+            "onemonth": "0.4898",
+            "oneyear": "2.9082",
+            "threeyear": "9.7362"
+        },
+        {
+            "name": "Foster Fixed Income",
+            "nabup": "1447.3751",
+            "scoringthreeyear": "",
+            "oneday": "0.0181",
+            "onemonth": "3.6964",
+            "oneyear": "8.8822",
+            "threeyear": "21.5249"
+        },
+        {
+            "name": "Grow Obligasi Optima Dinamis Kelas M",
+            "nabup": "1064.99",
+            "scoringthreeyear": "",
+            "oneday": "0.0272",
+            "onemonth": "2.6843",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Grow Obligasi Optima Dinamis Kelas O",
+            "nabup": "1093.11",
+            "scoringthreeyear": "",
+            "oneday": "0.0275",
+            "onemonth": "2.975",
+            "oneyear": "10.4866",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Grow Obligasi Optima Dinamis Kelas Q",
+            "nabup": "1075.65",
+            "scoringthreeyear": "",
+            "oneday": "0.027",
+            "onemonth": "2.0734",
+            "oneyear": "8.7229",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "HPAM Government Bond",
+            "nabup": "1692.566",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.7",
+            "oneyear": "5.85",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "HPAM Government Bond - Total Return*",
+            "nabup": "1772.07741602",
+            "scoringthreeyear": "",
+            "oneday": "0.0283",
+            "onemonth": "2.6959",
+            "oneyear": "10.8263",
+            "threeyear": "26.7809"
+        },
+        {
+            "name": "HPAM Pendapatan Tetap Prima",
+            "nabup": "1092.3679",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.7",
+            "oneyear": "8.15",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "HPAM Pendapatan Tetap Prima - Total Return*",
+            "nabup": "1264.39721595",
+            "scoringthreeyear": "",
+            "oneday": "0.0188",
+            "onemonth": "0.7108",
+            "oneyear": "8.3244",
+            "threeyear": "24.033"
+        },
+        {
+            "name": "HPAM Ultima Obligasi Plus",
+            "nabup": "1797.1963",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.88",
+            "oneyear": "10.48",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "HPAM Ultima Obligasi Plus - Total Return*",
+            "nabup": "1927.81929774",
+            "scoringthreeyear": "",
+            "oneday": "0.0091",
+            "onemonth": "1.883",
+            "oneyear": "10.9065",
+            "threeyear": "27.2004"
+        },
+        {
+            "name": "I AM Bond Fund",
+            "nabup": "1483.41",
+            "scoringthreeyear": "",
+            "oneday": "0.0074",
+            "onemonth": "2.9552",
+            "oneyear": "10.7874",
+            "threeyear": "26.7027"
+        },
+        {
+            "name": "ITB Harmoni BNI-AM",
+            "nabup": "1578.4544",
+            "scoringthreeyear": "",
+            "oneday": "0.0083",
+            "onemonth": "1.494",
+            "oneyear": "8.8395",
+            "threeyear": "23.644"
+        },
+        {
+            "name": "Inami Bond Fund",
+            "nabup": "1975.2457",
+            "scoringthreeyear": "",
+            "oneday": "-0.1154",
+            "onemonth": "-3.5148",
+            "oneyear": "-0.0264",
+            "threeyear": "10.8474"
+        },
+        {
+            "name": "Inami Indah Pendapatan Tetap Nusantara",
+            "nabup": "3347.3258",
+            "scoringthreeyear": "",
+            "oneday": "0.0461",
+            "onemonth": "1.5177",
+            "oneyear": "7.0933",
+            "threeyear": "19.359"
+        },
+        {
+            "name": "Inami Tracker Obligasi Nusantara",
+            "nabup": "3003.5097",
+            "scoringthreeyear": "",
+            "oneday": "-0.0241",
+            "onemonth": "-0.3347",
+            "oneyear": "6.4585",
+            "threeyear": "18.8222"
+        },
+        {
+            "name": "Infovesta Corporate Bond Index",
+            "nabup": "4353.4632",
+            "scoringthreeyear": "",
+            "oneday": "0.0023",
+            "onemonth": "0.3869",
+            "oneyear": "4.0409",
+            "threeyear": "11.5957"
+        },
+        {
+            "name": "Infovesta Fixed Income Fund Index",
+            "nabup": "5127.1683",
+            "scoringthreeyear": "",
+            "oneday": "0.0107",
+            "onemonth": "1.494",
+            "oneyear": "7.8924",
+            "threeyear": "19.1259"
+        },
+        {
+            "name": "Infovesta Government Bond Index",
+            "nabup": "11243.9172",
+            "scoringthreeyear": "",
+            "oneday": "0.0172",
+            "onemonth": "1.555",
+            "oneyear": "7.3936",
+            "threeyear": "19.9154"
+        },
+        {
+            "name": "Insight Government Fund",
+            "nabup": "1434.4148",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.51",
+            "oneyear": "5.68",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Insight Government Fund - Total Return*",
+            "nabup": "1847.63105418",
+            "scoringthreeyear": "",
+            "oneday": "0.0164",
+            "onemonth": "2.5143",
+            "oneyear": "9.9182",
+            "threeyear": "26.9123"
+        },
+        {
+            "name": "Insight Infra Development",
+            "nabup": "1308.9193",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.16",
+            "oneyear": "6.53",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Insight Infra Development - Total Return*",
+            "nabup": "1836.50239409",
+            "scoringthreeyear": "",
+            "oneday": "-0.0545",
+            "onemonth": "1.1563",
+            "oneyear": "6.6911",
+            "threeyear": "18.8888"
+        },
+        {
+            "name": "Insight Prime Fixed Income Fund",
+            "nabup": "1421.1078",
+            "scoringthreeyear": "",
+            "oneday": "0.006",
+            "onemonth": "0.6011",
+            "oneyear": "5.0961",
+            "threeyear": "15.7344"
+        },
+        {
+            "name": "Insight Renewable Energy Fund",
+            "nabup": "2486.7968",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.63",
+            "oneyear": "10.27",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Insight Renewable Energy Fund - Total Return*",
+            "nabup": "2707.03691752",
+            "scoringthreeyear": "",
+            "oneday": "0.0193",
+            "onemonth": "0.6274",
+            "oneyear": "10.2737",
+            "threeyear": "27.2774"
+        },
+        {
+            "name": "Insight Scholarship Fund",
+            "nabup": "1370.7821",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.01",
+            "oneyear": "4.53",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Insight Scholarship Fund - Total Return*",
+            "nabup": "1911.23349917",
+            "scoringthreeyear": "",
+            "oneday": "0.0058",
+            "onemonth": "1.0051",
+            "oneyear": "8.2427",
+            "threeyear": "20.7018"
+        },
+        {
+            "name": "Insight Simas Asna Pendapatan Tetap Syariah I Asna",
+            "nabup": "2162.1169",
+            "scoringthreeyear": "",
+            "oneday": "0.0413",
+            "onemonth": "1.6084",
+            "oneyear": "12.6148",
+            "threeyear": "33.4436"
+        },
+        {
+            "name": "Insight Trim Golf Pro Acceleration Fund I Golf Kelas A",
+            "nabup": "1059.9818",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.62",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Insight Trim Golf Pro Acceleration Fund I Golf Kelas A - Total Return*",
+            "nabup": "1085.30369037",
+            "scoringthreeyear": "",
+            "oneday": "0.019",
+            "onemonth": "0.6202",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Insight Trim Golf Pro Acceleration Fund I Golf Kelas B",
+            "nabup": "1085.2002",
+            "scoringthreeyear": "",
+            "oneday": "0.019",
+            "onemonth": "0.6225",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Investa Dana Dollar Mandiri Kelas A",
+            "nabup": "1.540219",
+            "scoringthreeyear": "",
+            "oneday": "0.233",
+            "onemonth": "1.3637",
+            "oneyear": "4.137",
+            "threeyear": "12.7626"
+        },
+        {
+            "name": "Investa Dana Dollar Mandiri Kelas D",
+            "nabup": "1.483733",
+            "scoringthreeyear": "",
+            "oneday": "0.233",
+            "onemonth": "1.3652",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "KISI Fixed Income Fund",
+            "nabup": "1424.9897",
+            "scoringthreeyear": "",
+            "oneday": "-0.0129",
+            "onemonth": "2.163",
+            "oneyear": "9.6751",
+            "threeyear": "25.3772"
+        },
+        {
+            "name": "KISI Fixed Income Sharia",
+            "nabup": "1018.1545",
+            "scoringthreeyear": "",
+            "oneday": "0.023",
+            "onemonth": "0.7457",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Kisi Fixed Income Fund Plus",
+            "nabup": "1167.8825",
+            "scoringthreeyear": "",
+            "oneday": "0.03",
+            "onemonth": "0.8673",
+            "oneyear": "10.5779",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Kiwoom Indonesia Bond Plus Fund",
+            "nabup": "668.15",
+            "scoringthreeyear": "",
+            "oneday": "-0.0822",
+            "onemonth": "-53.4611",
+            "oneyear": "-52.6625",
+            "threeyear": "-48.0859"
+        },
+        {
+            "name": "Lautandhana Maxima Income Fund",
+            "nabup": "1503.9847",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "-0.01",
+            "oneyear": "8.18",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Lautandhana Sharia Income Fund",
+            "nabup": "1272.4591",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.5",
+            "oneyear": "6.47",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Lif Bond Plus",
+            "nabup": "2190.0519",
+            "scoringthreeyear": "",
+            "oneday": "0.163",
+            "onemonth": "0.7178",
+            "oneyear": "7.7802",
+            "threeyear": "12.2682"
+        },
+        {
+            "name": "Lif Theologia Fixed Income",
+            "nabup": "1683.8445",
+            "scoringthreeyear": "",
+            "oneday": "0.0243",
+            "onemonth": "0.6091",
+            "oneyear": "9.5845",
+            "threeyear": "20.3087"
+        },
+        {
+            "name": "MNC Dana Likuid",
+            "nabup": "3462.8989",
+            "scoringthreeyear": "",
+            "oneday": "0.0213",
+            "onemonth": "0.6823",
+            "oneyear": "7.6155",
+            "threeyear": "21.2292"
+        },
+        {
+            "name": "MNC Dana Pendapatan Tetap III",
+            "nabup": "2016.9614",
+            "scoringthreeyear": "",
+            "oneday": "0.0046",
+            "onemonth": "0.8699",
+            "oneyear": "8.4483",
+            "threeyear": "18.2462"
+        },
+        {
+            "name": "MNC Dana SBN",
+            "nabup": "1509.6631",
+            "scoringthreeyear": "",
+            "oneday": "-0.0273",
+            "onemonth": "1.2406",
+            "oneyear": "6.361",
+            "threeyear": "16.1823"
+        },
+        {
+            "name": "MNC Dana Syariah",
+            "nabup": "3765.2082",
+            "scoringthreeyear": "",
+            "oneday": "0.0272",
+            "onemonth": "0.7273",
+            "oneyear": "7.214",
+            "threeyear": "20.5382"
+        },
+        {
+            "name": "MNC Syariah Pendapatan Tetap",
+            "nabup": "1606.7966",
+            "scoringthreeyear": "",
+            "oneday": "0.3263",
+            "onemonth": "2.6832",
+            "oneyear": "5.1424",
+            "threeyear": "17.0675"
+        },
+        {
+            "name": "Majoris Obligasi Utama Indonesia",
+            "nabup": "1708.0092",
+            "scoringthreeyear": "",
+            "oneday": "-0.001",
+            "onemonth": "0.5443",
+            "oneyear": "8.7524",
+            "threeyear": "21.0687"
+        },
+        {
+            "name": "Majoris Sukuk Negara Indonesia",
+            "nabup": "1529.7079",
+            "scoringthreeyear": "",
+            "oneday": "0.0903",
+            "onemonth": "2.3491",
+            "oneyear": "8.4598",
+            "threeyear": "20.9435"
+        },
+        {
+            "name": "Mandiri Investa Dana Obligasi Seri II Kelas A",
+            "nabup": "1720.67",
+            "scoringthreeyear": "",
+            "oneday": "0.0186",
+            "onemonth": "2.7431",
+            "oneyear": "8.6954",
+            "threeyear": "22.0862"
+        },
+        {
+            "name": "Mandiri Investa Dana Obligasi Seri II Kelas B",
+            "nabup": "1595.43",
+            "scoringthreeyear": "",
+            "oneday": "0.0226",
+            "onemonth": "0.0",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Mandiri Investa Dana Syariah Kelas A",
+            "nabup": "4734.33",
+            "scoringthreeyear": "",
+            "oneday": "0.0463",
+            "onemonth": "1.3771",
+            "oneyear": "8.6508",
+            "threeyear": "18.3828"
+        },
+        {
+            "name": "Mandiri Investa Dana Syariah kelas D",
+            "nabup": "4558.66",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.37",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Mandiri Investa Dana Syariah kelas D - Total Return*",
+            "nabup": "4730.883954",
+            "scoringthreeyear": "",
+            "oneday": "0.0463",
+            "onemonth": "1.3753",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Mandiri Investa Dana Utama Kelas A",
+            "nabup": "2496.96",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.95",
+            "oneyear": "8.38",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Mandiri Investa Dana Utama Kelas A - Total Return*",
+            "nabup": "3321.9210252",
+            "scoringthreeyear": "",
+            "oneday": "0.018",
+            "onemonth": "0.9493",
+            "oneyear": "8.5885",
+            "threeyear": "18.3882"
+        },
+        {
+            "name": "Mandiri Investa Dana Utama Kelas D",
+            "nabup": "2633.04",
+            "scoringthreeyear": "",
+            "oneday": "0.0182",
+            "onemonth": "0.952",
+            "oneyear": "8.0811",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Mandiri Obligasi Andalan",
+            "nabup": "1034.56",
+            "scoringthreeyear": "",
+            "oneday": "0.0222",
+            "onemonth": "0.5423",
+            "oneyear": "3.1877",
+            "threeyear": "5.0571"
+        },
+        {
+            "name": "Mandiri Obligasi Optima",
+            "nabup": "2078.09",
+            "scoringthreeyear": "",
+            "oneday": "0.014",
+            "onemonth": "0.5035",
+            "oneyear": "7.021",
+            "threeyear": "21.7208"
+        },
+        {
+            "name": "Mandiri Obligasi Optima 2",
+            "nabup": "1686.78",
+            "scoringthreeyear": "",
+            "oneday": "0.0172",
+            "onemonth": "1.6194",
+            "oneyear": "8.9595",
+            "threeyear": "19.6697"
+        },
+        {
+            "name": "Mandiri Obligasi Utama 2",
+            "nabup": "1306.7688",
+            "scoringthreeyear": "",
+            "oneday": "-0.0023",
+            "onemonth": "2.178",
+            "oneyear": "5.6428",
+            "threeyear": "8.3959"
+        },
+        {
+            "name": "Mandiri Obligasi Utama 3",
+            "nabup": "1243.0374",
+            "scoringthreeyear": "",
+            "oneday": "7.0E-4",
+            "onemonth": "1.8677",
+            "oneyear": "9.1293",
+            "threeyear": "22.1624"
+        },
+        {
+            "name": "Mandiri Obligasi Utama Sejahtera",
+            "nabup": "1082.2255",
+            "scoringthreeyear": "",
+            "oneday": "-0.0055",
+            "onemonth": "1.2256",
+            "oneyear": "5.4733",
+            "threeyear": "7.5122"
+        },
+        {
+            "name": "Manulife Dana Tetap Pemerintah",
+            "nabup": "3272.67",
+            "scoringthreeyear": "",
+            "oneday": "0.0024",
+            "onemonth": "2.7065",
+            "oneyear": "8.839",
+            "threeyear": "24.7987"
+        },
+        {
+            "name": "Manulife Dana Tetap Stabil Kelas M1",
+            "nabup": "1034.69",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.64",
+            "oneyear": "7.12",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife Dana Tetap Stabil Kelas M2",
+            "nabup": "1029.03",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.64",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife Dana Tetap Stabil Kelas M3",
+            "nabup": "1019.86",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.64",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife Dana Tetap Stabil Kelas M5",
+            "nabup": "1026.81",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.65",
+            "oneyear": "7.1",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife Dana Tetap Utama",
+            "nabup": "2391.78",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.86",
+            "oneyear": "9.33",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife Obligasi Negara Indonesia II Kelas A",
+            "nabup": "3192.67",
+            "scoringthreeyear": "",
+            "oneday": "-0.0138",
+            "onemonth": "2.2895",
+            "oneyear": "8.5403",
+            "threeyear": "22.1892"
+        },
+        {
+            "name": "Manulife Obligasi Negara Indonesia II Kelas D1",
+            "nabup": "1192.15",
+            "scoringthreeyear": "",
+            "oneday": "-0.0134",
+            "onemonth": "2.2892",
+            "oneyear": "8.5262",
+            "threeyear": "22.1853"
+        },
+        {
+            "name": "Manulife Obligasi Negara Indonesia II Kelas I1",
+            "nabup": "1445.08",
+            "scoringthreeyear": "",
+            "oneday": "-0.0083",
+            "onemonth": "2.4589",
+            "oneyear": "10.6053",
+            "threeyear": "29.3021"
+        },
+        {
+            "name": "Manulife Obligasi Negara Indonesia II Kelas I2",
+            "nabup": "1092.15",
+            "scoringthreeyear": "",
+            "oneday": "-0.0073",
+            "onemonth": "2.4887",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife Obligasi Negara Indonesia II Kelas Income 1",
+            "nabup": "1173.09",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.34",
+            "oneyear": "8.75",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife Obligasi Negara Indonesia II Kelas Income 2",
+            "nabup": "1006.32",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.33",
+            "oneyear": "8.77",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife Obligasi Unggulan Kelas A",
+            "nabup": "2770.44",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.94",
+            "oneyear": "7.52",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife Obligasi Unggulan Kelas I1",
+            "nabup": "1190.65",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.99",
+            "oneyear": "8.14",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife Obligasi Unggulan Kelas I2",
+            "nabup": "1089.4",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.01",
+            "oneyear": "8.36",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife Pendapatan Bulanan II",
+            "nabup": "1181.85",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.01",
+            "oneyear": "7.36",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife USD Fixed Income Kelas A",
+            "nabup": "1.2541",
+            "scoringthreeyear": "",
+            "oneday": "0.1437",
+            "onemonth": "0.8443",
+            "oneyear": "5.4841",
+            "threeyear": "13.8332"
+        },
+        {
+            "name": "Manulife USD Fixed Income Kelas A2",
+            "nabup": "1.0164",
+            "scoringthreeyear": "",
+            "oneday": "0.1478",
+            "onemonth": "0.9335",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife USD Fixed Income Kelas Income 2",
+            "nabup": "1.0231",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.85",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Manulife USD fixed Income Kelas Income 1",
+            "nabup": "1.0172",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.84",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Maybank Dana Obligasi Negara",
+            "nabup": "1173.35",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.74",
+            "oneyear": "8.74",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Maybank Dana Obligasi Negara - Non-Reinvestment Total Return*",
+            "nabup": "1268.25",
+            "scoringthreeyear": "",
+            "oneday": "-0.0166",
+            "onemonth": "2.1703",
+            "oneyear": "8.006",
+            "threeyear": "21.7504"
+        },
+        {
+            "name": "Maybank Dana Obligasi Negara - Reinvestment Total Return*",
+            "nabup": "1276.27722243",
+            "scoringthreeyear": "",
+            "oneday": "-0.0179",
+            "onemonth": "2.3499",
+            "oneyear": "8.6029",
+            "threeyear": "22.521"
+        },
+        {
+            "name": "Maybank Dana Pasti 2",
+            "nabup": "3202.77",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.97",
+            "oneyear": "7.61",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Maybank Dana Pasti 2 - Non-Reinvestment Total Return*",
+            "nabup": "3536.306",
+            "scoringthreeyear": "",
+            "oneday": "0.0048",
+            "onemonth": "0.3841",
+            "oneyear": "6.6261",
+            "threeyear": "17.8961"
+        },
+        {
+            "name": "Maybank Dana Pasti 2 - Reinvestment Total Return*",
+            "nabup": "3556.57714915",
+            "scoringthreeyear": "",
+            "oneday": "0.0053",
+            "onemonth": "0.4242",
+            "oneyear": "7.2013",
+            "threeyear": "18.5719"
+        },
+        {
+            "name": "Maybank Obligasi Syariah Negara",
+            "nabup": "1036.0515",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.57",
+            "oneyear": "5.14",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Maybank Obligasi Syariah Negara - Non-Reinvestment Total Return*",
+            "nabup": "1101.5615",
+            "scoringthreeyear": "",
+            "oneday": "-0.7578",
+            "onemonth": "0.0954",
+            "oneyear": "4.5155",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Maybank Obligasi Syariah Negara - Reinvestment Total Return*",
+            "nabup": "1105.19742523",
+            "scoringthreeyear": "",
+            "oneday": "-0.8053",
+            "onemonth": "0.1015",
+            "oneyear": "4.7689",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Mega Asset Mantap",
+            "nabup": "1657.8996",
+            "scoringthreeyear": "",
+            "oneday": "-0.0308",
+            "onemonth": "0.1149",
+            "oneyear": "1.7037",
+            "threeyear": "12.1529"
+        },
+        {
+            "name": "Mega Asset Mantap Plus",
+            "nabup": "2002.83",
+            "scoringthreeyear": "",
+            "oneday": "0.0015",
+            "onemonth": "0.1701",
+            "oneyear": "1.9519",
+            "threeyear": "12.4189"
+        },
+        {
+            "name": "Mega Dana Obligasi Dua",
+            "nabup": "2292.87",
+            "scoringthreeyear": "",
+            "oneday": "-0.0292",
+            "onemonth": "-0.9333",
+            "oneyear": "-10.3479",
+            "threeyear": "-2.3093"
+        },
+        {
+            "name": "Mega Dana Pendapatan Tetap",
+            "nabup": "2044.506",
+            "scoringthreeyear": "",
+            "oneday": "0.0126",
+            "onemonth": "0.4461",
+            "oneyear": "8.0813",
+            "threeyear": "28.3401"
+        },
+        {
+            "name": "Mega Dana Pendapatan Tetap Syariah",
+            "nabup": "1028.3773",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.0",
+            "oneyear": "0.0839",
+            "threeyear": "-2.3215"
+        },
+        {
+            "name": "Mega Dana Rido Tiga",
+            "nabup": "3259.8106",
+            "scoringthreeyear": "",
+            "oneday": "-0.2267",
+            "onemonth": "-6.741",
+            "oneyear": "-2.4182",
+            "threeyear": "8.6566"
+        },
+        {
+            "name": "NET Dana Stabil",
+            "nabup": "1377.0276",
+            "scoringthreeyear": "",
+            "oneday": "0.0227",
+            "onemonth": "1.5327",
+            "oneyear": "8.9495",
+            "threeyear": "27.0733"
+        },
+        {
+            "name": "Net Dana Gemilang",
+            "nabup": "3281.6829",
+            "scoringthreeyear": "",
+            "oneday": "-0.005",
+            "onemonth": "0.8836",
+            "oneyear": "6.485",
+            "threeyear": "20.0771"
+        },
+        {
+            "name": "Nusadana Fixed Income",
+            "nabup": "1113.9742",
+            "scoringthreeyear": "",
+            "oneday": "0.0107",
+            "onemonth": "0.5788",
+            "oneyear": "7.2929",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Amanah Syariah Kelas A",
+            "nabup": "3055.42",
+            "scoringthreeyear": "",
+            "oneday": "0.0124",
+            "onemonth": "1.7056",
+            "oneyear": "7.4392",
+            "threeyear": "17.847"
+        },
+        {
+            "name": "PNM Amanah Syariah Kelas B",
+            "nabup": "1066.74",
+            "scoringthreeyear": "",
+            "oneday": "0.0094",
+            "onemonth": "1.6127",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Amanah Syariah Kelas D",
+            "nabup": "1024.31",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.65",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Amanah Syariah Kelas D - Total Return*",
+            "nabup": "1113.51058955",
+            "scoringthreeyear": "",
+            "oneday": "0.0135",
+            "onemonth": "1.6283",
+            "oneyear": "7.2115",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Cinta Anak Bangsa Kelas Diamond",
+            "nabup": "1044.8719",
+            "scoringthreeyear": "",
+            "oneday": "0.042",
+            "onemonth": "1.6012",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Cinta Anak Bangsa Kelas Gold",
+            "nabup": "1044.8343",
+            "scoringthreeyear": "",
+            "oneday": "0.0413",
+            "onemonth": "1.5815",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Dana Bertumbuh",
+            "nabup": "1727.0418",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "3.1",
+            "oneyear": "10.63",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Dana Bertumbuh - Total Return*",
+            "nabup": "2418.77303781",
+            "scoringthreeyear": "",
+            "oneday": "-0.0139",
+            "onemonth": "2.1949",
+            "oneyear": "7.6384",
+            "threeyear": "20.4411"
+        },
+        {
+            "name": "PNM Dana Optima Kelas A",
+            "nabup": "1319.9423",
+            "scoringthreeyear": "",
+            "oneday": "0.0033",
+            "onemonth": "2.1427",
+            "oneyear": "8.7999",
+            "threeyear": "21.2319"
+        },
+        {
+            "name": "PNM Dana Sejahtera II",
+            "nabup": "3778.73",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.31",
+            "oneyear": "9.63",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Dana Sejahtera II - Total Return*",
+            "nabup": "4616.7443843",
+            "scoringthreeyear": "",
+            "oneday": "0.0184",
+            "onemonth": "1.2514",
+            "oneyear": "8.4626",
+            "threeyear": "22.7028"
+        },
+        {
+            "name": "PNM Dana Surat Berharga Negara",
+            "nabup": "1734.26",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.53",
+            "oneyear": "9.36",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Dana Surat Berharga Negara - Total Return*",
+            "nabup": "2016.91729241",
+            "scoringthreeyear": "",
+            "oneday": "0.0332",
+            "onemonth": "1.5788",
+            "oneyear": "8.8484",
+            "threeyear": "25.5973"
+        },
+        {
+            "name": "PNM Dana Surat Berharga Negara II Kelas A",
+            "nabup": "1669.06",
+            "scoringthreeyear": "",
+            "oneday": "0.0174",
+            "onemonth": "1.7937",
+            "oneyear": "9.55",
+            "threeyear": "22.2522"
+        },
+        {
+            "name": "PNM Dana Surat Berharga Negara II Kelas B",
+            "nabup": "1092.14",
+            "scoringthreeyear": "",
+            "oneday": "0.0147",
+            "onemonth": "1.707",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Dana Surat Berharga Negara II Kelas D",
+            "nabup": "1044.57",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.52",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Dana Surat Berharga Negara II Kelas D - Total Return*",
+            "nabup": "1129.78063139",
+            "scoringthreeyear": "",
+            "oneday": "0.0168",
+            "onemonth": "1.6796",
+            "oneyear": "8.7129",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Kaffah",
+            "nabup": "1100.3495",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.78",
+            "oneyear": "3.61",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Kaffah - Total Return*",
+            "nabup": "1495.04010641",
+            "scoringthreeyear": "",
+            "oneday": "-0.0155",
+            "onemonth": "2.0326",
+            "oneyear": "7.8568",
+            "threeyear": "17.4114"
+        },
+        {
+            "name": "PNM Optima Bulanan",
+            "nabup": "1016.3333",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.12",
+            "oneyear": "1.21",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM Optima Bulanan - Total Return*",
+            "nabup": "1197.74833788",
+            "scoringthreeyear": "",
+            "oneday": "0.0168",
+            "onemonth": "0.5589",
+            "oneyear": "5.3888",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM SBN 90",
+            "nabup": "1083.8843",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.96",
+            "oneyear": "0.91",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "PNM SBN 90 - Total Return*",
+            "nabup": "1502.00866179",
+            "scoringthreeyear": "",
+            "oneday": "0.036",
+            "onemonth": "0.6882",
+            "oneyear": "0.6535",
+            "threeyear": "8.9712"
+        },
+        {
+            "name": "PNM Surat Berharga Syariah Negara",
+            "nabup": "1263.1759",
+            "scoringthreeyear": "",
+            "oneday": "0.0147",
+            "onemonth": "1.9218",
+            "oneyear": "7.9886",
+            "threeyear": "20.0146"
+        },
+        {
+            "name": "Pacific Fixed Income",
+            "nabup": "1646.1014",
+            "scoringthreeyear": "",
+            "oneday": "-0.0263",
+            "onemonth": "1.7126",
+            "oneyear": "7.4007",
+            "threeyear": "19.4717"
+        },
+        {
+            "name": "Panin Dana Obligasi Bersama",
+            "nabup": "951.3678",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.47",
+            "oneyear": "2.5",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Panin Dana Obligasi Bersama - Total Return*",
+            "nabup": "1593.41104676",
+            "scoringthreeyear": "",
+            "oneday": "-0.0167",
+            "onemonth": "0.9365",
+            "oneyear": "8.9933",
+            "threeyear": "20.3581"
+        },
+        {
+            "name": "Panin Dana Obligasi Bersama Tiga",
+            "nabup": "1721.3665",
+            "scoringthreeyear": "",
+            "oneday": "0.0721",
+            "onemonth": "2.0046",
+            "oneyear": "11.3954",
+            "threeyear": "30.6971"
+        },
+        {
+            "name": "Panin Dana Pendapatan Berkala",
+            "nabup": "1056.2314",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.54",
+            "oneyear": "8.66",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Panin Dana Pendapatan Berkala - Total Return*",
+            "nabup": "1838.54518052",
+            "scoringthreeyear": "",
+            "oneday": "-8.0E-4",
+            "onemonth": "1.5489",
+            "oneyear": "9.0009",
+            "threeyear": "20.2636"
+        },
+        {
+            "name": "Panin Dana Pendapatan Utama",
+            "nabup": "1444.7914",
+            "scoringthreeyear": "",
+            "oneday": "-0.0067",
+            "onemonth": "1.2935",
+            "oneyear": "9.0019",
+            "threeyear": "20.2743"
+        },
+        {
+            "name": "Panin Dana Utama Plus 2",
+            "nabup": "3471.74",
+            "scoringthreeyear": "",
+            "oneday": "-0.0049",
+            "onemonth": "1.7554",
+            "oneyear": "8.8931",
+            "threeyear": "21.3284"
+        },
+        {
+            "name": "Panin Gebyar Indonesia II",
+            "nabup": "3157.2592",
+            "scoringthreeyear": "",
+            "oneday": "-5.0E-4",
+            "onemonth": "3.6662",
+            "oneyear": "10.9301",
+            "threeyear": "25.8346"
+        },
+        {
+            "name": "Pendapatan Tetap Utama Kelas I",
+            "nabup": "946.76",
+            "scoringthreeyear": "",
+            "oneday": "0.0391",
+            "onemonth": "0.4307",
+            "oneyear": "2.6721",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Pendapatan Tetap Utama Kelas S",
+            "nabup": "2697.76",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.88",
+            "oneyear": "8.57",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Pendapatan Tetap Utama Kelas S - Total Return*",
+            "nabup": "5361.91743187",
+            "scoringthreeyear": "",
+            "oneday": "0.0198",
+            "onemonth": "0.4389",
+            "oneyear": "3.581",
+            "threeyear": "9.3988"
+        },
+        {
+            "name": "Phillip Government Bond",
+            "nabup": "1492.6478",
+            "scoringthreeyear": "",
+            "oneday": "0.0569",
+            "onemonth": "2.0951",
+            "oneyear": "7.4095",
+            "threeyear": "17.6684"
+        },
+        {
+            "name": "Pinnacle Dana Obligasi Unggulan",
+            "nabup": "1626.6298",
+            "scoringthreeyear": "",
+            "oneday": "0.0212",
+            "onemonth": "0.6798",
+            "oneyear": "6.7356",
+            "threeyear": "21.9923"
+        },
+        {
+            "name": "Pinnacle Indonesia Bond Fund",
+            "nabup": "1698.8355",
+            "scoringthreeyear": "",
+            "oneday": "0.0142",
+            "onemonth": "1.8445",
+            "oneyear": "9.3282",
+            "threeyear": "21.6274"
+        },
+        {
+            "name": "Premier Obligasi",
+            "nabup": "1048.1287",
+            "scoringthreeyear": "",
+            "oneday": "0.0371",
+            "onemonth": "1.0927",
+            "oneyear": "2.3208",
+            "threeyear": "1.8179"
+        },
+        {
+            "name": "Premier Obligasi II",
+            "nabup": "1138.9149",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.69",
+            "oneyear": "8.2",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Premier Obligasi II - Total Return*",
+            "nabup": "1233.95301589",
+            "scoringthreeyear": "",
+            "oneday": "0.0274",
+            "onemonth": "0.3353",
+            "oneyear": "7.6999",
+            "threeyear": "18.528"
+        },
+        {
+            "name": "Premier Obligasi Nusantara",
+            "nabup": "1005.0086",
+            "scoringthreeyear": "",
+            "oneday": "0.009",
+            "onemonth": "1.0493",
+            "oneyear": "2.9361",
+            "threeyear": "0.25"
+        },
+        {
+            "name": "Principal Bond",
+            "nabup": "49636.85",
+            "scoringthreeyear": "",
+            "oneday": "0.0251",
+            "onemonth": "2.247",
+            "oneyear": "9.7206",
+            "threeyear": "28.2457"
+        },
+        {
+            "name": "Principal Prime Income Fund 4",
+            "nabup": "2396.05",
+            "scoringthreeyear": "",
+            "oneday": "-0.0742",
+            "onemonth": "1.3965",
+            "oneyear": "1.7587",
+            "threeyear": "0.5662"
+        },
+        {
+            "name": "Principal Total Return Bond Fund",
+            "nabup": "2710.84",
+            "scoringthreeyear": "",
+            "oneday": "-0.0221",
+            "onemonth": "1.3716",
+            "oneyear": "6.0243",
+            "threeyear": "7.1614"
+        },
+        {
+            "name": "Prospera Obligasi",
+            "nabup": "5356.6795",
+            "scoringthreeyear": "",
+            "oneday": "-0.0135",
+            "onemonth": "0.4852",
+            "oneyear": "6.8678",
+            "threeyear": "17.5807"
+        },
+        {
+            "name": "Prospera Obligasi Plus",
+            "nabup": "4664.0844",
+            "scoringthreeyear": "",
+            "oneday": "0.0173",
+            "onemonth": "0.8804",
+            "oneyear": "5.8184",
+            "threeyear": "16.7966"
+        },
+        {
+            "name": "Purwanto Dana Stabil Plus",
+            "nabup": "1102.6767",
+            "scoringthreeyear": "",
+            "oneday": "0.0502",
+            "onemonth": "1.1693",
+            "oneyear": "7.943",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "RD Haji Syariah I Hajj",
+            "nabup": "5496.8954",
+            "scoringthreeyear": "",
+            "oneday": "0.0186",
+            "onemonth": "0.6165",
+            "oneyear": "10.0459",
+            "threeyear": "25.8854"
+        },
+        {
+            "name": "Recapital Pendapatan Tetap Dana Gemilang",
+            "nabup": "1026.3855",
+            "scoringthreeyear": "",
+            "oneday": "0.0143",
+            "onemonth": "1.4237",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Reliance Dana Terencana",
+            "nabup": "2023.258",
+            "scoringthreeyear": "",
+            "oneday": "0.153",
+            "onemonth": "-0.6186",
+            "oneyear": "4.2777",
+            "threeyear": "14.848"
+        },
+        {
+            "name": "SAM Dana Obligasi",
+            "nabup": "1986.3292",
+            "scoringthreeyear": "",
+            "oneday": "0.076",
+            "onemonth": "2.9112",
+            "oneyear": "10.8417",
+            "threeyear": "26.42"
+        },
+        {
+            "name": "SAM Dana Obligasi Prima",
+            "nabup": "1586.4494",
+            "scoringthreeyear": "",
+            "oneday": "-0.0375",
+            "onemonth": "2.4639",
+            "oneyear": "8.7313",
+            "threeyear": "24.8512"
+        },
+        {
+            "name": "SAM Sukuk Syariah Sejahtera",
+            "nabup": "2498.8866",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.73",
+            "oneyear": "8.27",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "SAM Sukuk Syariah Sejahtera - Total Return*",
+            "nabup": "3003.97252429",
+            "scoringthreeyear": "",
+            "oneday": "0.0072",
+            "onemonth": "1.7472",
+            "oneyear": "8.5443",
+            "threeyear": "20.4741"
+        },
+        {
+            "name": "SBSN Anargya Superoptima",
+            "nabup": "1046.0329",
+            "scoringthreeyear": "",
+            "oneday": "-0.0243",
+            "onemonth": "0.5111",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "STAR Fixed Income 3",
+            "nabup": "1236.8758",
+            "scoringthreeyear": "",
+            "oneday": "0.0094",
+            "onemonth": "1.5107",
+            "oneyear": "8.2531",
+            "threeyear": "23.1846"
+        },
+        {
+            "name": "STAR Fixed Income 4 Kelas Dana",
+            "nabup": "1090.2394",
+            "scoringthreeyear": "",
+            "oneday": "0.0129",
+            "onemonth": "0.8524",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "STAR Fixed Income 4 Kelas Utama",
+            "nabup": "1208.1983",
+            "scoringthreeyear": "",
+            "oneday": "0.0152",
+            "onemonth": "0.9258",
+            "oneyear": "9.3959",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "STAR Fixed Income Dollar",
+            "nabup": "1.066117",
+            "scoringthreeyear": "",
+            "oneday": "0.0095",
+            "onemonth": "0.3548",
+            "oneyear": "4.3469",
+            "threeyear": "18.077"
+        },
+        {
+            "name": "STAR Obligasi Negara Prima",
+            "nabup": "1848.7373",
+            "scoringthreeyear": "",
+            "oneday": "0.054",
+            "onemonth": "2.7911",
+            "oneyear": "10.5319",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "STAR Stable Income Fund Kelas Prioritas",
+            "nabup": "1020.7202",
+            "scoringthreeyear": "",
+            "oneday": "0.0177",
+            "onemonth": "0.7542",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "STAR Stable Income Fund Kelas Utama",
+            "nabup": "2149.8906",
+            "scoringthreeyear": "",
+            "oneday": "0.0166",
+            "onemonth": "0.7206",
+            "oneyear": "8.3098",
+            "threeyear": "23.7118"
+        },
+        {
+            "name": "Sam Dana Pendapatan Tetap",
+            "nabup": "1945.33",
+            "scoringthreeyear": "",
+            "oneday": "-0.0426",
+            "onemonth": "1.2165",
+            "oneyear": "7.8199",
+            "threeyear": "19.971"
+        },
+        {
+            "name": "Sam Obligasi Optima Kelas A",
+            "nabup": "1169.29",
+            "scoringthreeyear": "",
+            "oneday": "-0.006",
+            "onemonth": "1.6977",
+            "oneyear": "9.5148",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Sam Obligasi Optima Kelas D",
+            "nabup": "1048.28",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.69",
+            "oneyear": "9.17",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Sam Obligasi Optima Kelas D - Total Return*",
+            "nabup": "1172.44140032",
+            "scoringthreeyear": "",
+            "oneday": "-0.0057",
+            "onemonth": "1.6968",
+            "oneyear": "9.6469",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Sam Obligasi Optima Kelas S",
+            "nabup": "1051.05",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.7",
+            "oneyear": "9.31",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Sam Obligasi Optima Kelas S - Total Return*",
+            "nabup": "1173.10607435",
+            "scoringthreeyear": "",
+            "oneday": "-0.0057",
+            "onemonth": "1.7208",
+            "oneyear": "9.621",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Schroder Dana Andalan II",
+            "nabup": "1108.58",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.51",
+            "oneyear": "5.23",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Schroder Dana Mantap Plus II",
+            "nabup": "2941.13",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "2.06",
+            "oneyear": "8.54",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Schroder Income Fund",
+            "nabup": "1083.79",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.12",
+            "oneyear": "7.07",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Schroder Prestasi Gebyar Indonesia II",
+            "nabup": "3663.365",
+            "scoringthreeyear": "",
+            "oneday": "0.0154",
+            "onemonth": "2.1813",
+            "oneyear": "9.1707",
+            "threeyear": "23.9984"
+        },
+        {
+            "name": "Schroder USD Bond Fund Class A",
+            "nabup": "1.7328",
+            "scoringthreeyear": "",
+            "oneday": "0.104",
+            "onemonth": "0.8087",
+            "oneyear": "5.3886",
+            "threeyear": "14.9605"
+        },
+        {
+            "name": "Schroder USD Bond Fund Class I",
+            "nabup": "1.6944",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.8",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Semesta Dana Obligasi I",
+            "nabup": "1247.4273",
+            "scoringthreeyear": "",
+            "oneday": "0.0256",
+            "onemonth": "0.5295",
+            "oneyear": "6.7077",
+            "threeyear": "20.7935"
+        },
+        {
+            "name": "Sequis Bond Optima",
+            "nabup": "1607.3932",
+            "scoringthreeyear": "",
+            "oneday": "0.0035",
+            "onemonth": "1.9934",
+            "oneyear": "8.6397",
+            "threeyear": "17.7383"
+        },
+        {
+            "name": "Sequis Pendapatan Mantap",
+            "nabup": "1301.7155",
+            "scoringthreeyear": "",
+            "oneday": "8.0E-4",
+            "onemonth": "0.5749",
+            "oneyear": "7.2729",
+            "threeyear": "22.2114"
+        },
+        {
+            "name": "Sequis Pendapatan Stabil",
+            "nabup": "1941.9433",
+            "scoringthreeyear": "",
+            "oneday": "-0.0116",
+            "onemonth": "2.0042",
+            "oneyear": "8.8782",
+            "threeyear": "21.2418"
+        },
+        {
+            "name": "Sequis Pendapatan Tetap",
+            "nabup": "1770.3758",
+            "scoringthreeyear": "",
+            "oneday": "0.0073",
+            "onemonth": "2.9241",
+            "oneyear": "8.9296",
+            "threeyear": "24.6861"
+        },
+        {
+            "name": "Setiabudi Dana Obligasi Optimal",
+            "nabup": "1341.6667",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.2",
+            "oneyear": "3.82",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Setiabudi Dana Obligasi Plus",
+            "nabup": "1811.3343",
+            "scoringthreeyear": "",
+            "oneday": "0.0039",
+            "onemonth": "0.6618",
+            "oneyear": "7.0939",
+            "threeyear": "19.3609"
+        },
+        {
+            "name": "Setiabudi Dana Obligasi Prima",
+            "nabup": "1809.38",
+            "scoringthreeyear": "",
+            "oneday": "0.0122",
+            "onemonth": "0.694",
+            "oneyear": "7.2454",
+            "threeyear": "20.415"
+        },
+        {
+            "name": "Setiabudi Dana Obligasi Ultima",
+            "nabup": "1563.7154",
+            "scoringthreeyear": "",
+            "oneday": "-0.0146",
+            "onemonth": "0.7272",
+            "oneyear": "6.6892",
+            "threeyear": "19.1158"
+        },
+        {
+            "name": "Setiabudi Dana Obligasi Unggulan",
+            "nabup": "1697.073",
+            "scoringthreeyear": "",
+            "oneday": "0.0309",
+            "onemonth": "1.0464",
+            "oneyear": "8.5397",
+            "threeyear": "23.3096"
+        },
+        {
+            "name": "Setiabudi USD Bond Fund",
+            "nabup": "1.076",
+            "scoringthreeyear": "",
+            "oneday": "0.0279",
+            "onemonth": "0.4575",
+            "oneyear": "4.9859",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Si DanaObligasi Maxima",
+            "nabup": "6038.82",
+            "scoringthreeyear": "",
+            "oneday": "-0.0225",
+            "onemonth": "0.7021",
+            "oneyear": "8.4819",
+            "threeyear": "22.9704"
+        },
+        {
+            "name": "Simas Danamas Instrumen Negara",
+            "nabup": "3037.8253",
+            "scoringthreeyear": "",
+            "oneday": "-0.0131",
+            "onemonth": "2.4035",
+            "oneyear": "9.9281",
+            "threeyear": "24.1623"
+        },
+        {
+            "name": "Simas Danamas Mantap Plus",
+            "nabup": "3922.2737",
+            "scoringthreeyear": "",
+            "oneday": "0.0151",
+            "onemonth": "0.4833",
+            "oneyear": "7.9734",
+            "threeyear": "20.6777"
+        },
+        {
+            "name": "Simas Income Syariah",
+            "nabup": "1122.8913",
+            "scoringthreeyear": "",
+            "oneday": "0.1327",
+            "onemonth": "0.6923",
+            "oneyear": "7.4142",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Simas Pendapatan Berkembang",
+            "nabup": "1144.1017",
+            "scoringthreeyear": "",
+            "oneday": "0.1749",
+            "onemonth": "0.6533",
+            "oneyear": "6.2848",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Simas Pendapatan Optima",
+            "nabup": "1042.8103",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.56",
+            "oneyear": "8.21",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Simas Pendapatan Optima - Total Return*",
+            "nabup": "1215.39801018",
+            "scoringthreeyear": "",
+            "oneday": "0.016",
+            "onemonth": "0.5648",
+            "oneyear": "8.0064",
+            "threeyear": "20.7551"
+        },
+        {
+            "name": "Simas Pendapatan Tetap Andalan",
+            "nabup": "1770.9079",
+            "scoringthreeyear": "",
+            "oneday": "0.0131",
+            "onemonth": "0.4107",
+            "oneyear": "6.0029",
+            "threeyear": "17.139"
+        },
+        {
+            "name": "Simas Pendapatan Tetap Prestasi",
+            "nabup": "1718.1192",
+            "scoringthreeyear": "",
+            "oneday": "0.0121",
+            "onemonth": "0.341",
+            "oneyear": "5.6805",
+            "threeyear": "15.403"
+        },
+        {
+            "name": "Simas Syariah Pendapatan Tetap",
+            "nabup": "1403.575",
+            "scoringthreeyear": "",
+            "oneday": "0.0158",
+            "onemonth": "0.5056",
+            "oneyear": "7.2362",
+            "threeyear": "19.4745"
+        },
+        {
+            "name": "Simpan Bond Fund",
+            "nabup": "1109.5596",
+            "scoringthreeyear": "",
+            "oneday": "-0.0286",
+            "onemonth": "1.6432",
+            "oneyear": "8.9254",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Sinarmas Hidup Sejahtera",
+            "nabup": "1676.0691",
+            "scoringthreeyear": "",
+            "oneday": "0.0148",
+            "onemonth": "1.0423",
+            "oneyear": "7.9949",
+            "threeyear": "21.0624"
+        },
+        {
+            "name": "Star Orion Stable Dollar Bond",
+            "nabup": "1.0952",
+            "scoringthreeyear": "",
+            "oneday": "0.0091",
+            "onemonth": "0.3758",
+            "oneyear": "4.3048",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Star Stable Amanah Sukuk",
+            "nabup": "1173.5113",
+            "scoringthreeyear": "",
+            "oneday": "0.0161",
+            "onemonth": "0.7039",
+            "oneyear": "9.2353",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Star Stable Income Fund Kelas Bagi Hasil",
+            "nabup": "1005.3277",
+            "scoringthreeyear": "",
+            "oneday": "0.0169",
+            "onemonth": "-0.3171",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Star Stable Income Fund Kelas Profesional",
+            "nabup": "1042.7782",
+            "scoringthreeyear": "",
+            "oneday": "0.0178",
+            "onemonth": "0.7551",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Sucorinvest Bond Fund",
+            "nabup": "1675.89",
+            "scoringthreeyear": "",
+            "oneday": "-0.0167",
+            "onemonth": "2.6642",
+            "oneyear": "10.7463",
+            "threeyear": "8.3736"
+        },
+        {
+            "name": "Sucorinvest Monthly Income Fund",
+            "nabup": "1107.05",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.55",
+            "oneyear": "7.33",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Sucorinvest Monthly Income Fund - Non-Reinvestment Total Return*",
+            "nabup": "1294.66",
+            "scoringthreeyear": "",
+            "oneday": "0.0131",
+            "onemonth": "0.4703",
+            "oneyear": "6.5853",
+            "threeyear": "20.5299"
+        },
+        {
+            "name": "Sucorinvest Monthly Income Fund - Reinvestment Total Return*",
+            "nabup": "1314.38989437",
+            "scoringthreeyear": "",
+            "oneday": "0.0154",
+            "onemonth": "0.5492",
+            "oneyear": "7.0285",
+            "threeyear": "22.2555"
+        },
+        {
+            "name": "Sucorinvest Phei AAA Corporate Bond Fund",
+            "nabup": "1043.8911",
+            "scoringthreeyear": "",
+            "oneday": "0.007",
+            "onemonth": "0.7817",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Sucorinvest Stable Fund",
+            "nabup": "1405.81",
+            "scoringthreeyear": "",
+            "oneday": "0.0164",
+            "onemonth": "0.6098",
+            "oneyear": "5.6206",
+            "threeyear": "14.0663"
+        },
+        {
+            "name": "Syailendra Fixed Income Fund Kelas A",
+            "nabup": "2808.4",
+            "scoringthreeyear": "",
+            "oneday": "0.0192",
+            "onemonth": "1.7477",
+            "oneyear": "9.2397",
+            "threeyear": "23.8545"
+        },
+        {
+            "name": "Syailendra Liberty Fund",
+            "nabup": "1.2222",
+            "scoringthreeyear": "",
+            "oneday": "0.0819",
+            "onemonth": "0.7086",
+            "oneyear": "6.0753",
+            "threeyear": "12.3862"
+        },
+        {
+            "name": "Syailendra Pendapatan Tetap Optima",
+            "nabup": "943.0236",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.33",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Syailendra Pendapatan Tetap Optima - Total Return*",
+            "nabup": "1552.7483735",
+            "scoringthreeyear": "",
+            "oneday": "-0.0058",
+            "onemonth": "0.4943",
+            "oneyear": "5.4458",
+            "threeyear": "12.5157"
+        },
+        {
+            "name": "Syailendra Pendapatan Tetap Optima Syariah",
+            "nabup": "1107.8309",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.5",
+            "oneyear": "0.76",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Syailendra Pendapatan Tetap Optima Syariah - Total Return*",
+            "nabup": "1553.20104681",
+            "scoringthreeyear": "",
+            "oneday": "0.0291",
+            "onemonth": "1.3865",
+            "oneyear": "6.0726",
+            "threeyear": "16.8474"
+        },
+        {
+            "name": "Syailendra Pendapatan Tetap Premium",
+            "nabup": "1934.2983",
+            "scoringthreeyear": "",
+            "oneday": "0.0033",
+            "onemonth": "0.7497",
+            "oneyear": "6.4499",
+            "threeyear": "19.0692"
+        },
+        {
+            "name": "Syailendra Pendapatan Total Return Kelas A",
+            "nabup": "1044.9654",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.72",
+            "oneyear": "7.44",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Syailendra Pendapatan Total Return Kelas A - Total Return*",
+            "nabup": "1142.09708",
+            "scoringthreeyear": "",
+            "oneday": "-0.0114",
+            "onemonth": "0.6557",
+            "oneyear": "7.1633",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Syailendra Providentia Fixed Income Fund",
+            "nabup": "1732.2562",
+            "scoringthreeyear": "",
+            "oneday": "0.0142",
+            "onemonth": "1.2209",
+            "oneyear": "9.539",
+            "threeyear": "22.3083"
+        },
+        {
+            "name": "Syailendra Sharia Fixed Income Fund Kelas A",
+            "nabup": "1145.7815",
+            "scoringthreeyear": "",
+            "oneday": "0.016",
+            "onemonth": "1.1656",
+            "oneyear": "10.9619",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Syailendra Steady Income Fund",
+            "nabup": "1049.1",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "1.09",
+            "oneyear": "6.2",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Syailendra Steady Income Fund - Total Return*",
+            "nabup": "1668.53553581",
+            "scoringthreeyear": "",
+            "oneday": "0.0882",
+            "onemonth": "0.6869",
+            "oneyear": "5.3677",
+            "threeyear": "14.4962"
+        },
+        {
+            "name": "Syailendra Strategic Income Fund",
+            "nabup": "1708.5688",
+            "scoringthreeyear": "",
+            "oneday": "0.0061",
+            "onemonth": "1.3303",
+            "oneyear": "8.7501",
+            "threeyear": "24.0511"
+        },
+        {
+            "name": "Tram Pendapatan Tetap USD",
+            "nabup": "1.3311",
+            "scoringthreeyear": "",
+            "oneday": "-0.0075",
+            "onemonth": "0.0601",
+            "oneyear": "2.6291",
+            "threeyear": "8.2899"
+        },
+        {
+            "name": "Tram Strategic Plus Kelas A",
+            "nabup": "2173.09",
+            "scoringthreeyear": "",
+            "oneday": "0.0041",
+            "onemonth": "1.7164",
+            "oneyear": "8.1607",
+            "threeyear": "22.2527"
+        },
+        {
+            "name": "Trim Dana Tetap 2 Kelas A",
+            "nabup": "3457.06",
+            "scoringthreeyear": "",
+            "oneday": "0.0145",
+            "onemonth": "0.6047",
+            "oneyear": "8.1169",
+            "threeyear": "20.7854"
+        },
+        {
+            "name": "Trim Dana Tetap 2 Kelas B",
+            "nabup": "1067.28",
+            "scoringthreeyear": "",
+            "oneday": "0.0159",
+            "onemonth": "0.6498",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Trimegah Bakti Ganesha Abadi Kelas A",
+            "nabup": "1058.4",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.59",
+            "oneyear": "8.25",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Trimegah Bakti Ganesha Abadi Kelas B",
+            "nabup": "1061.43",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.62",
+            "oneyear": "8.49",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Trimegah Bakti Ganesha Abadi Kelas C",
+            "nabup": "1121.29",
+            "scoringthreeyear": "",
+            "oneday": "0.0125",
+            "onemonth": "0.6481",
+            "oneyear": "9.0569",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Trimegah Dana Obligasi Nusantara",
+            "nabup": "1193.2205",
+            "scoringthreeyear": "",
+            "oneday": "0.0096",
+            "onemonth": "0.922",
+            "oneyear": "9.5692",
+            "threeyear": "22.4994"
+        },
+        {
+            "name": "Trimegah Dana Tetap Nusantara",
+            "nabup": "1847.05",
+            "scoringthreeyear": "",
+            "oneday": "0.0374",
+            "onemonth": "1.1428",
+            "oneyear": "9.1386",
+            "threeyear": "17.7973"
+        },
+        {
+            "name": "Trimegah Dana Tetap Prima",
+            "nabup": "1044.7676",
+            "scoringthreeyear": "",
+            "oneday": "0.0017",
+            "onemonth": "0.5018",
+            "oneyear": "3.553",
+            "threeyear": "1.7845"
+        },
+        {
+            "name": "Trimegah Dana Tetap Syariah 2",
+            "nabup": "1133.1694",
+            "scoringthreeyear": "",
+            "oneday": "0.0718",
+            "onemonth": "1.4558",
+            "oneyear": "7.9822",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Trimegah Dana Tetap Syariah Kelas A",
+            "nabup": "1504.7987",
+            "scoringthreeyear": "",
+            "oneday": "0.0053",
+            "onemonth": "0.7209",
+            "oneyear": "9.2589",
+            "threeyear": "25.7976"
+        },
+        {
+            "name": "Trimegah Dana Tetap Syariah Kelas B",
+            "nabup": "1026.692",
+            "scoringthreeyear": "",
+            "oneday": "0.0056",
+            "onemonth": "0.7304",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Trimegah Fixed Income Plan",
+            "nabup": "1198.837",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.55",
+            "oneyear": "7.74",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Trimegah Fixed Income Plan Syariah",
+            "nabup": "1068.57",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.62",
+            "oneyear": "8.44",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Trimegah Obligasi Nusantara",
+            "nabup": "1482.99",
+            "scoringthreeyear": "",
+            "oneday": "0.0013",
+            "onemonth": "1.93",
+            "oneyear": "11.8419",
+            "threeyear": "31.9492"
+        },
+        {
+            "name": "Trimegah Pendapatan Tetap Hijau Inklusif",
+            "nabup": "1149.7399",
+            "scoringthreeyear": "",
+            "oneday": "-0.0149",
+            "onemonth": "1.8648",
+            "oneyear": "9.3474",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Trimegah Pendapatan Tetap Prima Nusa",
+            "nabup": "1017.5302",
+            "scoringthreeyear": "",
+            "oneday": "-0.0207",
+            "onemonth": "0.8683",
+            "oneyear": "3.9601",
+            "threeyear": "6.7491"
+        },
+        {
+            "name": "Trimegah Pendapatan Tetap Prima Syariah",
+            "nabup": "1083.8456",
+            "scoringthreeyear": "",
+            "oneday": "0.0308",
+            "onemonth": "1.3993",
+            "oneyear": "2.4801",
+            "threeyear": "0.6921"
+        },
+        {
+            "name": "Trimegah Sepak Bola Merah Putih Kelas A",
+            "nabup": "1010.79",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.0",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Trimegah Sepak Bola Merah Putih Kelas B",
+            "nabup": "1066.12",
+            "scoringthreeyear": "",
+            "oneday": "0.0469",
+            "onemonth": "0.8352",
+            "oneyear": "0.0",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "UOBAM Dana Membangun Negeri D",
+            "nabup": "1018.699",
+            "scoringthreeyear": "",
+            "oneday": "0.0",
+            "onemonth": "0.36",
+            "oneyear": "7.55",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "UOBAM Dana Membangun Negeri G",
+            "nabup": "1296.5198",
+            "scoringthreeyear": "",
+            "oneday": "0.0146",
+            "onemonth": "0.4677",
+            "oneyear": "9.2383",
+            "threeyear": "23.2931"
+        },
+        {
+            "name": "UOBAM Inovasi Obligasi Nasional",
+            "nabup": "1099.1561",
+            "scoringthreeyear": "",
+            "oneday": "0.154",
+            "onemonth": "0.2843",
+            "oneyear": "9.4162",
+            "threeyear": "20.6687"
+        },
+        {
+            "name": "Valbury Stable Growth Fund",
+            "nabup": "1232.4555",
+            "scoringthreeyear": "",
+            "oneday": "-0.0659",
+            "onemonth": "2.4632",
+            "oneyear": "10.6125",
+            "threeyear": "0.0"
+        },
+        {
+            "name": "Victoria Fixed Income",
+            "nabup": "1237.9677",
+            "scoringthreeyear": "",
+            "oneday": "0.0105",
+            "onemonth": "1.2993",
+            "oneyear": "8.7989",
+            "threeyear": "22.7703"
+        },
+        {
+            "name": "Victoria Obligasi Negara Syariah",
+            "nabup": "1518.1022",
+            "scoringthreeyear": "",
+            "oneday": "0.0864",
+            "onemonth": "1.8608",
+            "oneyear": "8.0519",
+            "threeyear": "20.922"
+        }
+    ]
+}

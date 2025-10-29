@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mutual Fund List</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css"
+      rel="stylesheet" />
+    <style>
+      .sortable {
+        cursor: pointer;
+      }
+      .sort-icon {
+        display: inline-block;
+        width: 1em;
+        margin-left: 0.5em;
+      }
+      .number-cell {
+        text-align: right;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container mt-4">
+      <h1 class="mb-4">Mutual Fund List</h1>
+
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <p class="mb-0" id="lastUpdate"></p>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col-md-6">
+          <input
+            type="text"
+            id="searchInput"
+            class="form-control"
+            placeholder="Search by name..." />
+        </div>
+      </div>
+
+      <div class="table-responsive">
+        <table class="table table-striped table-hover">
+          <thead class="table-dark">
+            <tr>
+              <th class="sortable" data-sort="name">
+                Name <span class="sort-icon"></span>
+              </th>
+              <th class="sortable text-end" data-sort="nabup">
+                NABUP <span class="sort-icon"></span>
+              </th>
+              <th class="sortable text-end" data-sort="scoringthreeyear">
+                Scoring 3Y <span class="sort-icon"></span>
+              </th>
+              <th class="sortable text-end" data-sort="oneday">
+                1D Return <span class="sort-icon"></span>
+              </th>
+              <th class="sortable text-end" data-sort="onemonth">
+                1M Return <span class="sort-icon"></span>
+              </th>
+              <th class="sortable text-end" data-sort="oneyear">
+                1Y Return <span class="sort-icon"></span>
+              </th>
+              <th class="sortable text-end" data-sort="threeyear">
+                3Y Return <span class="sort-icon"></span>
+              </th>
+            </tr>
+          </thead>
+          <tbody id="fundTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script>
+      let currentSort = "name";
+      let currentOrder = "asc";
+      let searchTimer = null;
+
+      function formatNumber(value) {
+        if (!value || value === "") return "";
+        return parseFloat(value).toFixed(2);
+      }
+
+      function updateLastUpdate(timestamp) {
+        const element = document.getElementById("lastUpdate");
+        element.textContent = `Last Updated: ${new Date(
+          timestamp
+        ).toLocaleString()}`;
+      }
+
+      function loadFunds() {
+        const searchTerm = document.getElementById("searchInput").value;
+        fetch(
+          `/api/funds?search=${encodeURIComponent(
+            searchTerm
+          )}&sort=${currentSort}&order=${currentOrder}`
+        )
+          .then((response) => response.json())
+          .then((funds) => {
+            const tbody = document.getElementById("fundTableBody");
+            tbody.innerHTML = "";
+
+            // Find and remove last_update from funds array
+            const lastUpdateIndex = funds.findIndex((fund) =>
+              fund.hasOwnProperty("last_update")
+            );
+            let lastUpdate;
+            if (lastUpdateIndex !== -1) {
+              lastUpdate = funds.splice(lastUpdateIndex, 1)[0];
+              updateLastUpdate(lastUpdate.last_update);
+            }
+
+            funds.forEach((fund) => {
+              const row = document.createElement("tr");
+              row.innerHTML = `
+                            <td>${fund.name}</td>
+                            <td class="number-cell">${fund.nabup}</td>
+                            <td class="number-cell">${
+                              fund.scoringthreeyear || ""
+                            }</td>
+                            <td class="number-cell">${formatNumber(
+                              fund.oneday
+                            )}%</td>
+                            <td class="number-cell">${formatNumber(
+                              fund.onemonth
+                            )}%</td>
+                            <td class="number-cell">${formatNumber(
+                              fund.oneyear
+                            )}%</td>
+                            <td class="number-cell">${formatNumber(
+                              fund.threeyear
+                            )}%</td>
+                        `;
+              tbody.appendChild(row);
+            });
+          })
+          .catch((error) => console.error("Error loading funds:", error));
+      }
+
+      function updateSortIcons() {
+        document.querySelectorAll(".sort-icon").forEach((icon) => {
+          const column = icon.parentElement.dataset.sort;
+          if (column === currentSort) {
+            icon.innerHTML = currentOrder === "asc" ? "↑" : "↓";
+          } else {
+            icon.innerHTML = "";
+          }
+        });
+      }
+
+      // Set up sorting
+      document.querySelectorAll(".sortable").forEach((header) => {
+        header.addEventListener("click", () => {
+          const sort = header.dataset.sort;
+          if (sort === currentSort) {
+            currentOrder = currentOrder === "asc" ? "desc" : "asc";
+          } else {
+            currentSort = sort;
+            currentOrder = "asc";
+          }
+          updateSortIcons();
+          loadFunds();
+        });
+      });
+
+      // Set up search with debouncing
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        if (searchTimer) {
+          clearTimeout(searchTimer);
+        }
+        searchTimer = setTimeout(() => {
+          loadFunds();
+        }, 300);
+      });
+
+      // Initial load
+      updateSortIcons();
+      loadFunds();
+    </script>
+  </body>
+</html>
