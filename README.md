@@ -104,6 +104,9 @@ $env:FLASK_APP = 'reksadana.py'
     - or header `X-API-TOKEN: <token>`
     - or query param `?token=<token>`
 
+  Example (PowerShell):
+  curl -i -H "X-API-TOKEN: 123" http://127.0.0.1:5000/portfolio/add
+
 - `POST /add_to_portfolio` - Adds a portfolio entry. Expects JSON:
   ```json
   {
@@ -115,6 +118,9 @@ $env:FLASK_APP = 'reksadana.py'
     "total_unit": 10.0
   }
   ```
+
+- `GET /sendtelegram` - Returns the total one-day return for each fund for the current date.
+  - Returns JSON: `{ "result": "success", "date": "YYYY-MM-DD", "data": [["Fund Name", 123.45, 12.34]], "total": 123.45, "telegram_response": { ... } }`
 
 ## Notes on timestamp
 

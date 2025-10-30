@@ -38,9 +38,14 @@
 
       <!-- Master Data Table -->
       <div class="card">
-        <div class="card-header d-flex justify-content-between align-items-center">
+        <div
+          class="card-header d-flex justify-content-between align-items-center">
           <span>Master Data Entries</span>
-          <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#addMasterModal">
+          <button
+            type="button"
+            class="btn btn-primary btn-sm"
+            data-bs-toggle="modal"
+            data-bs-target="#addMasterModal">
             ADD MASTER DATA
           </button>
         </div>
@@ -90,12 +95,23 @@
     </div>
 
     <!-- Add Master Data Modal -->
-    <div class="modal fade" id="addMasterModal" tabindex="-1" aria-labelledby="addMasterModalLabel" aria-hidden="true">
+    <div
+      class="modal fade"
+      id="addMasterModal"
+      tabindex="-1"
+      aria-labelledby="addMasterModalLabel"
+      aria-hidden="true">
       <div class="modal-dialog">
         <div class="modal-content">
           <div class="modal-header">
-            <h5 class="modal-title" id="addMasterModalLabel">Add Master Data</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            <h5 class="modal-title" id="addMasterModalLabel">
+              Add Master Data
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"></button>
           </div>
           <div class="modal-body">
             <form id="addMasterForm" method="POST" action="/add_master_data">
@@ -110,30 +126,56 @@
               </div>
               <div class="mb-3">
                 <label for="totalUnit" class="form-label">Total Units</label>
-                <input type="number" class="form-control" id="totalUnit" name="total_unit" step="0.0001" required>
+                <input
+                  type="number"
+                  class="form-control"
+                  id="totalUnit"
+                  name="total_unit"
+                  step="0.0001"
+                  required />
               </div>
             </form>
           </div>
           <div class="modal-footer">
-            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
-            <button type="submit" form="addMasterForm" class="btn btn-primary">Add</button>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal">
+              Cancel
+            </button>
+            <button type="submit" form="addMasterForm" class="btn btn-primary">
+              Add
+            </button>
           </div>
         </div>
       </div>
     </div>
 
     <!-- Edit Master Data Modal -->
-    <div class="modal fade" id="editMasterModal" tabindex="-1" aria-labelledby="editMasterModalLabel" aria-hidden="true">
+    <div
+      class="modal fade"
+      id="editMasterModal"
+      tabindex="-1"
+      aria-labelledby="editMasterModalLabel"
+      aria-hidden="true">
       <div class="modal-dialog">
         <div class="modal-content">
           <div class="modal-header">
-            <h5 class="modal-title" id="editMasterModalLabel">Edit Master Data</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            <h5 class="modal-title" id="editMasterModalLabel">
+              Edit Master Data
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"></button>
           </div>
           <div class="modal-body">
             <form id="editMasterForm" method="POST">
               <div class="mb-3">
-                <label for="editName" class="form-label">Select Fund Name</label>
+                <label for="editName" class="form-label"
+                  >Select Fund Name</label
+                >
                 <select class="form-select" id="editName" name="name" required>
                   <option value="">Choose a fund...</option>
                   {% for fund in mutual_funds %}
@@ -142,14 +184,29 @@
                 </select>
               </div>
               <div class="mb-3">
-                <label for="editTotalUnit" class="form-label">Total Units</label>
-                <input type="number" class="form-control" id="editTotalUnit" name="total_unit" step="0.0001" required>
+                <label for="editTotalUnit" class="form-label"
+                  >Total Units</label
+                >
+                <input
+                  type="number"
+                  class="form-control"
+                  id="editTotalUnit"
+                  name="total_unit"
+                  step="0.0001"
+                  required />
               </div>
             </form>
           </div>
           <div class="modal-footer">
-            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
-            <button type="submit" id="editSubmitBtn" class="btn btn-primary">Update</button>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal">
+              Cancel
+            </button>
+            <button type="submit" id="editSubmitBtn" class="btn btn-primary">
+              Update
+            </button>
           </div>
         </div>
       </div>
@@ -168,7 +225,8 @@
         const form = document.getElementById("editMasterForm");
         form.action = `/update_master_data/${id}`;
         document.getElementById("editName").value = name;
-        document.getElementById("editTotalUnit").value = parseFloat(totalUnit) || "";
+        document.getElementById("editTotalUnit").value =
+          parseFloat(totalUnit) || "";
         if (editModal) editModal.show();
       }
     </script>

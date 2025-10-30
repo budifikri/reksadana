@@ -3,7 +3,7 @@ from bs4 import BeautifulSoup
 import json
 from datetime import datetime, timedelta, time as dt_time
 from flask import Flask, render_template, jsonify, request, redirect, url_for
-from models import init_db, add_portfolio, get_all_portfolios, update_portfolio, delete_portfolio, update_portfolio_values, add_master_data, get_all_master_data, update_master_data, delete_master_data
+from models import init_db, add_portfolio, get_all_portfolios, update_portfolio, delete_portfolio, update_portfolio_values, add_master_data, get_all_master_data, update_master_data, delete_master_data, get_total_oneday_return_by_fund
 import os
 import time
 
@@ -412,6 +412,70 @@ def update_master_data_route(id):
 def delete_master_data_route(id):
     delete_master_data(id)
     return redirect(url_for('master_data'))
+
+@app.route('/sendtelegram')
+def send_telegram():
+    now = datetime.now()
+    today = now.strftime("%d %b %Y %H:%M")
+    data = get_total_oneday_return_by_fund(now.date().isoformat())
+    total = sum(item[1] for item in data)
+
+    # Calculate total saldo for today's portfolio
+    portfolios = get_all_portfolios()
+    local_date = now.date()
+    start_utc = datetime.combine(local_date, dt_time.min) - timedelta(hours=7)
+    end_utc = datetime.combine(local_date, dt_time.max) - timedelta(hours=7)
+    
+    daily_portfolios = []
+    for p in portfolios:
+        try:
+            p_datetime = datetime.fromisoformat(p['date'].split('.')[0])
+            if start_utc <= p_datetime <= end_utc:
+                daily_portfolios.append(p)
+        except (ValueError, KeyError):
+            continue
+
+    def safe_num(v):
+        try:
+            return float(v) if v is not None else 0.0
+        except (ValueError, TypeError):
+            return 0.0
+
+    saldo = sum(safe_num(p.get('nabup')) * safe_num(p.get('total_unit')) for p in daily_portfolios)
+
+    # Header
+    message = f"<b>📊 Laporan Harian Reksa Dana</b>\n"
+    message += f"<b>Tanggal:</b> {today}\n\n"
+
+    # Setiap item tampil di 2 baris agar rapi di HP
+    for i, (name, total_oneday, oneyear) in enumerate(data, 1):
+        message += (
+            f"<b>{i}. {name}</b>\n"
+            f"💰 Rp {total_oneday:,.0f} | 📈 {oneyear:.2f}%\n\n"
+        )
+
+    message += f"<b>Total:</b> Rp {total:,.0f}\n"
+    message += f"<b>Total Saldo:</b> Rp {saldo:,.0f}"
+
+    telegram_url = (
+        "https://api.telegram.org/"
+        "bot8231432835:AAE2PpLbqn8VF-mr5jWGf5QbDC9donfJy7M/sendMessage"
+    )
+
+    response = requests.post(telegram_url, json={
+        "chat_id": 765778288,
+        "text": message,
+        "parse_mode": "HTML"
+    })
+
+    return jsonify({
+        'result': 'success',
+        'date': today,
+        'data': data,
+        'total': total,
+        'saldo': saldo,
+        'telegram_response': response.json()
+    })
 
 if __name__ == "__main__":
     init_db()

@@ -279,3 +279,33 @@ def delete_master_data(id):
 
     conn.commit()
     conn.close()
+
+def get_total_oneday_return_by_fund(date):
+    conn = sqlite3.connect('mutual_fund.db')
+    c = conn.cursor()
+
+    c.execute('''
+        SELECT name, SUM(total_oneday), oneyear
+        FROM portfolio
+        WHERE DATE(date) = ?
+        GROUP BY name
+        ORDER BY SUM(total_oneday) DESC, oneyear DESC
+    ''', (date,))
+
+    data = c.fetchall()
+    conn.close()
+    return data
+
+def get_total_saldo(date):
+    conn = sqlite3.connect('mutual_fund.db')
+    c = conn.cursor()
+
+    c.execute('''
+        SELECT SUM(nabup * total_unit)
+        FROM portfolio
+        WHERE DATE(date) = ?
+    ''', (date,))
+
+    total_saldo = c.fetchone()[0]
+    conn.close()
+    return total_saldo

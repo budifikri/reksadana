@@ -86,12 +86,12 @@
                 class="number-column">
                 NABUP
               </th>
-              <th
+              <!-- <th
                 style="cursor: pointer"
                 onclick="sortTable(2)"
                 class="number-column">
                 Scoring 3Y
-              </th>
+              </th> -->
               <th
                 style="cursor: pointer"
                 onclick="sortTable(3)"
@@ -116,7 +116,7 @@
                 class="number-column">
                 3Y Return (%)
               </th>
-              <th>Action</th>
+              <!-- <th>Action</th> -->
             </tr>
           </thead>
           <tbody id="tableBody">
@@ -124,18 +124,18 @@
             <tr>
               <td>{{ fund.name }}</td>
               <td class="number-column">{{ fund.nabup }}</td>
-              <td class="number-column">{{ fund.scoringthreeyear }}</td>
+              <!-- <td class="number-column">{{ fund.scoringthreeyear }}</td> -->
               <td class="number-column">{{ fund.oneday }}</td>
               <td class="number-column">{{ fund.onemonth }}</td>
               <td class="number-column">{{ fund.oneyear }}</td>
               <td class="number-column">{{ fund.threeyear }}</td>
-              <td>
+              <!-- <td>
                 <button
                   class="btn btn-primary btn-sm"
                   onclick="addToPortfolio('{{ fund.name }}', '{{ fund.nabup }}', '{{ fund.oneday }}', '{{ fund.onemonth }}', '{{ fund.oneyear }}')">
                   Add to Portfolio
                 </button>
-              </td>
+              </td> -->
             </tr>
             {% endfor %}
           </tbody>
