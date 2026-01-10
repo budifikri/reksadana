@@ -1,0 +1,13 @@
+# Environments
+.env
+.venv
+/instance
+# databases
+*.db
+# data files
+*.json
+# logs
+*.log
+# python
+__pycache__/
+*.pyc
