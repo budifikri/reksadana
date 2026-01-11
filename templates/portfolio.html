@@ -40,13 +40,21 @@
       </ul>
 
       <h1 class="mb-4">My Portfolio</h1>
-      <!-- <div class="mb-2">
+      <div class="mb-2">
         <a
+          id="refresh-button"
           href="/portfolio/refresh?date={{ request.args.get('date', current_date) }}"
           class="btn btn-sm btn-outline-primary"
-          >Refresh</a
         >
-      </div> -->
+          <span
+            class="spinner-border spinner-border-sm"
+            role="status"
+            aria-hidden="true"
+            style="display: none"
+          ></span>
+          Refresh
+        </a>
+      </div>
 
       <!-- Date Filter Form -->
       <div class="mb-3">
@@ -254,88 +262,97 @@
       }
 
       // Update fund info when selection changes
-      document.getElementById("name").addEventListener("change", function () {
-        const selectedOption = this.options[this.selectedIndex];
-        const nabup = selectedOption.dataset.nabup || "-";
-        const oneday = selectedOption.dataset.oneday || "-";
-        const onemonth = selectedOption.dataset.onemonth || "-";
-        const oneyear = selectedOption.dataset.oneyear || "-";
+      if (document.getElementById("name")) {
+        document.getElementById("name").addEventListener("change", function () {
+          const selectedOption = this.options[this.selectedIndex];
+          const nabup = selectedOption.dataset.nabup || "-";
+          const oneday = selectedOption.dataset.oneday || "-";
+          const onemonth = selectedOption.dataset.onemonth || "-";
+          const oneyear = selectedOption.dataset.oneyear || "-";
 
-        document.getElementById("nabupInfo").textContent = nabup;
-        document.getElementById("onedayInfo").textContent = oneday;
-        document.getElementById("onemonthInfo").textContent = onemonth;
-        document.getElementById("oneyearInfo").textContent = oneyear;
-      });
+          document.getElementById("nabupInfo").textContent = nabup;
+          document.getElementById("onedayInfo").textContent = oneday;
+          document.getElementById("onemonthInfo").textContent = onemonth;
+          document.getElementById("oneyearInfo").textContent = oneyear;
+        });
+      }
 
       // Handle form submission
-      document
-        .getElementById("portfolioForm")
-        .addEventListener("submit", function (e) {
-          e.preventDefault();
+      if (document.getElementById("portfolioForm")) {
+        document
+          .getElementById("portfolioForm")
+          .addEventListener("submit", function (e) {
+            e.preventDefault();
 
-          // Get selected fund data
-          const selectedOption =
-            document.getElementById("name").options[
-              document.getElementById("name").selectedIndex
-            ];
-          if (!selectedOption.value) {
-            showAlert("Please select a fund", "danger");
-            return;
-          }
+            // Get selected fund data
+            const selectedOption =
+              document.getElementById("name").options[
+                document.getElementById("name").selectedIndex
+              ];
+            if (!selectedOption.value) {
+              showAlert("Please select a fund", "danger");
+              return;
+            }
 
-          // Get and validate total units
-          const totalUnit = document.getElementById("totalUnit").value;
-          if (!totalUnit || isNaN(totalUnit) || totalUnit <= 0) {
-            showAlert("Please enter a valid number of units", "danger");
-            return;
-          }
+            // Get and validate total units
+            const totalUnit = document.getElementById("totalUnit").value;
+            if (!totalUnit || isNaN(totalUnit) || totalUnit <= 0) {
+              showAlert("Please enter a valid number of units", "danger");
+              return;
+            }
 
-          // Prepare data for submission
-          const data = {
-            name: selectedOption.value,
-            nabup: parseFloat(selectedOption.dataset.nabup) || 0,
-            total_unit: parseFloat(totalUnit),
-            oneday: parseFloat(selectedOption.dataset.oneday) || 0,
-            onemonth: parseFloat(selectedOption.dataset.onemonth) || 0,
-            oneyear: parseFloat(selectedOption.dataset.oneyear) || 0,
-          };
+            // Prepare data for submission
+            const data = {
+              name: selectedOption.value,
+              nabup: parseFloat(selectedOption.dataset.nabup) || 0,
+              total_unit: parseFloat(totalUnit),
+              oneday: parseFloat(selectedOption.dataset.oneday) || 0,
+              onemonth: parseFloat(selectedOption.dataset.onemonth) || 0,
+              oneyear: parseFloat(selectedOption.dataset.oneyear) || 0,
+            };
 
-          // Submit data
-          fetch("/add_to_portfolio", {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-            },
-            body: JSON.stringify(data),
-          })
-            .then((response) => {
-              if (!response.ok) {
-                throw new Error("Network response was not ok");
-              }
-              return response.json();
+            // Submit data
+            fetch("/add_to_portfolio", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify(data),
             })
-            .then((result) => {
-              if (result.status === "success") {
-                showAlert("Successfully added to portfolio", "success");
-                // Reset form
-                this.reset();
-                document.getElementById("nabupInfo").textContent = "-";
-                document.getElementById("onedayInfo").textContent = "-";
-                document.getElementById("onemonthInfo").textContent = "-";
-                document.getElementById("oneyearInfo").textContent = "-";
-                // Hide modal
-                addModal.hide();
-                // Reload page after a short delay to show the success message
-                setTimeout(() => window.location.reload(), 1000);
-              } else {
-                throw new Error(result.message || "Failed to add to portfolio");
-              }
-            })
-            .catch((error) => {
-              console.error("Error:", error);
-              showAlert(error.message || "Error adding to portfolio", "danger");
-            });
-        });
+              .then((response) => {
+                if (!response.ok) {
+                  throw new Error("Network response was not ok");
+                }
+                return response.json();
+              })
+              .then((result) => {
+                if (result.status === "success") {
+                  showAlert("Successfully added to portfolio", "success");
+                  // Reset form
+                  this.reset();
+                  document.getElementById("nabupInfo").textContent = "-";
+                  document.getElementById("onedayInfo").textContent = "-";
+                  document.getElementById("onemonthInfo").textContent = "-";
+                  document.getElementById("oneyearInfo").textContent = "-";
+                  // Hide modal
+                  addModal.hide();
+                  // Reload page after a short delay to show the success message
+                  setTimeout(() => window.location.reload(), 1000);
+                } else {
+                  throw new Error(result.message || "Failed to add to portfolio");
+                }
+              })
+              .catch((error) => {
+                console.error("Error:", error);
+                showAlert(error.message || "Error adding to portfolio", "danger");
+              });
+          });
+      }
+
+      document.getElementById('refresh-button').addEventListener('click', function() {
+        this.classList.add('disabled');
+        this.querySelector('.spinner-border').style.display = 'inline-block';
+      });
     </script>
   </body>
 </html>
