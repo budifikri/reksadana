@@ -11,6 +11,18 @@
       .number-column {
         text-align: right;
       }
+      .sort-icon {
+        width: 1em;
+        height: 1em;
+        vertical-align: middle;
+        fill: currentColor;
+        display: inline-block;
+        margin-left: 0.25em;
+        opacity: 0.4;
+      }
+      th[aria-sort] .sort-icon {
+        opacity: 1;
+      }
       .table-container {
         max-width: 100%;
         overflow-x: auto;
@@ -79,42 +91,41 @@
         <table class="table table-striped table-hover">
           <thead class="table-dark sticky-header">
             <tr>
-              <th style="cursor: pointer" onclick="sortTable(0)">Name ▼</th>
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(1)"
-                class="number-column">
+              <th scope="col" style="cursor: pointer;" onclick="sortTable(0)" aria-sort="none">
+                Name
+                <svg class="sort-icon sort-asc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z"/></svg>
+                <svg class="sort-icon sort-desc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1z"/></svg>
+                <svg class="sort-icon sort-none" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5a.5.5 0 0 0-1 0v8.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L3.5 11.293V2.5zm3.5 1a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5zM7.5 6a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5zm0 3a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1h-3zm0 3a.5.5 0 0 0 0 1h1a.5.5 0 0 0 0-1h-1z"/></svg>
+              </th>
+              <th scope="col" style="cursor: pointer;" onclick="sortTable(1)" class="number-column" aria-sort="none">
                 NABUP
+                <svg class="sort-icon sort-asc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z"/></svg>
+                <svg class="sort-icon sort-desc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1z"/></svg>
+                <svg class="sort-icon sort-none" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5a.5.5 0 0 0-1 0v8.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L3.5 11.293V2.5zm3.5 1a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5zM7.5 6a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5zm0 3a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1h-3zm0 3a.5.5 0 0 0 0 1h1a.5.5 0 0 0 0-1h-1z"/></svg>
               </th>
-              <!-- <th
-                style="cursor: pointer"
-                onclick="sortTable(2)"
-                class="number-column">
-                Scoring 3Y
-              </th> -->
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(3)"
-                class="number-column">
+              <th scope="col" style="cursor: pointer;" onclick="sortTable(2)" class="number-column" aria-sort="none">
                 1D Return (%)
+                <svg class="sort-icon sort-asc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z"/></svg>
+                <svg class="sort-icon sort-desc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1z"/></svg>
+                <svg class="sort-icon sort-none" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5a.5.5 0 0 0-1 0v8.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L3.5 11.293V2.5zm3.5 1a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5zM7.5 6a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5zm0 3a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1h-3zm0 3a.5.5 0 0 0 0 1h1a.5.5 0 0 0 0-1h-1z"/></svg>
               </th>
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(4)"
-                class="number-column">
+              <th scope="col" style="cursor: pointer;" onclick="sortTable(3)" class="number-column" aria-sort="none">
                 1M Return (%)
+                <svg class="sort-icon sort-asc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z"/></svg>
+                <svg class="sort-icon sort-desc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1z"/></svg>
+                <svg class="sort-icon sort-none" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5a.5.5 0 0 0-1 0v8.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L3.5 11.293V2.5zm3.5 1a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5zM7.5 6a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5zm0 3a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1h-3zm0 3a.5.5 0 0 0 0 1h1a.5.5 0 0 0 0-1h-1z"/></svg>
               </th>
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(5)"
-                class="number-column">
+              <th scope="col" style="cursor: pointer;" onclick="sortTable(4)" class="number-column" aria-sort="none">
                 1Y Return (%)
+                <svg class="sort-icon sort-asc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z"/></svg>
+                <svg class="sort-icon sort-desc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1z"/></svg>
+                <svg class="sort-icon sort-none" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5a.5.5 0 0 0-1 0v8.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L3.5 11.293V2.5zm3.5 1a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5zM7.5 6a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5zm0 3a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1h-3zm0 3a.5.5 0 0 0 0 1h1a.5.5 0 0 0 0-1h-1z"/></svg>
               </th>
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(6)"
-                class="number-column">
+              <th scope="col" style="cursor: pointer;" onclick="sortTable(5)" class="number-column" aria-sort="none">
                 3Y Return (%)
+                <svg class="sort-icon sort-asc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z"/></svg>
+                <svg class="sort-icon sort-desc" viewBox="0 0 16 16" aria-hidden="true" style="display:none;"><path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1z"/></svg>
+                <svg class="sort-icon sort-none" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5a.5.5 0 0 0-1 0v8.793l-1.146-1.147a.5.5 0 0 0-.708.708l2 1.999.007.007a.497.497 0 0 0 .7-.006l2-2a.5.5 0 0 0-.707-.708L3.5 11.293V2.5zm3.5 1a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5zM7.5 6a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5zm0 3a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1h-3zm0 3a.5.5 0 0 0 0 1h1a.5.5 0 0 0 0-1h-1z"/></svg>
               </th>
               <!-- <th>Action</th> -->
             </tr>
@@ -210,53 +221,65 @@
         });
 
       // Sorting functionality
-      let sortDirection = 1; // 1 for ascending, -1 for descending
-      let lastSortedColumn = 0;
+      let sortDirection = {};
 
       function sortTable(columnIndex) {
         const tbody = document.getElementById("tableBody");
         const rows = Array.from(tbody.getElementsByTagName("tr"));
+        const headers = document.querySelectorAll("th[scope='col']");
 
-        // Update sort direction
-        if (lastSortedColumn === columnIndex) {
-          sortDirection = -sortDirection;
+        // Initialize or toggle sort direction for the current column
+        if (sortDirection[columnIndex] === 'asc') {
+          sortDirection[columnIndex] = 'desc';
         } else {
-          sortDirection = 1;
-          lastSortedColumn = columnIndex;
+          sortDirection[columnIndex] = 'asc';
         }
 
-        // Update sort arrows in header
-        const headers = document.querySelectorAll("th");
-        headers.forEach(
-          (header) =>
-            (header.textContent = header.textContent
-              .replace(" ▼", "")
-              .replace(" ▲", ""))
-        );
-        headers[columnIndex].textContent += sortDirection === 1 ? " ▼" : " ▲";
-
-        // Sort rows
-        rows.sort((a, b) => {
-          let aValue = a.cells[columnIndex].textContent;
-          let bValue = b.cells[columnIndex].textContent;
-
-          if (columnIndex > 0) {
-            // Numeric columns
-            aValue = parseFloat(aValue) || 0;
-            bValue = parseFloat(bValue) || 0;
+        // Reset other columns' sort direction and icons
+        headers.forEach((header, index) => {
+          if (index !== columnIndex) {
+            sortDirection[index] = null;
+            header.setAttribute('aria-sort', 'none');
+            header.querySelector('.sort-asc').style.display = 'none';
+            header.querySelector('.sort-desc').style.display = 'none';
+            header.querySelector('.sort-none').style.display = 'inline-block';
           }
+        });
 
-          if (aValue < bValue) return -sortDirection;
-          if (aValue > bValue) return sortDirection;
+        // Set current column's icon and ARIA attribute
+        const currentHeader = headers[columnIndex];
+        currentHeader.setAttribute('aria-sort', sortDirection[columnIndex] === 'asc' ? 'ascending' : 'descending');
+        currentHeader.querySelector('.sort-asc').style.display = sortDirection[columnIndex] === 'asc' ? 'inline-block' : 'none';
+        currentHeader.querySelector('.sort-desc').style.display = sortDirection[columnIndex] === 'desc' ? 'inline-block' : 'none';
+        currentHeader.querySelector('.sort-none').style.display = 'none';
+
+        // Sort logic
+        rows.sort((a, b) => {
+          let aText = a.cells[columnIndex].textContent.trim();
+          let bText = b.cells[columnIndex].textContent.trim();
+
+          // Handle numeric or string comparison
+          const isNumeric = !isNaN(parseFloat(aText)) && isFinite(aText) && !isNaN(parseFloat(bText)) && isFinite(bText);
+          let aValue = isNumeric ? parseFloat(aText) : aText.toLowerCase();
+          let bValue = isNumeric ? parseFloat(bText) : bText.toLowerCase();
+
+          if (aValue < bValue) {
+            return sortDirection[columnIndex] === 'asc' ? -1 : 1;
+          }
+          if (aValue > bValue) {
+            return sortDirection[columnIndex] === 'asc' ? 1 : -1;
+          }
           return 0;
         });
 
-        // Reorder rows in the table
-        rows.forEach((row) => tbody.appendChild(row));
+        // Re-append sorted rows to the table body
+        rows.forEach(row => tbody.appendChild(row));
       }
 
-      // Initial sort by name
-      sortTable(0);
+      // Initial sort by name, ascending
+      document.addEventListener('DOMContentLoaded', function() {
+        sortTable(0);
+      });
 
       // Portfolio functionality
       let currentFundData = null;
