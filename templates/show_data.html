@@ -55,14 +55,22 @@
       <div class="mb-3">
         <a
           href="/scrape/last"
+          id="scrapeLastDayBtn"
           class="btn btn-sm {% if active_day == 'last' %}btn-primary{% else %}btn-outline-primary{% endif %} me-2"
-          >Last Day</a
+          onclick="handleScrapeClick(this)"
         >
+          <span class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+          <span class="button-text">Last Day</span>
+        </a>
         <a
           href="/scrape/yesterday"
+          id="scrapeYesterdayBtn"
           class="btn btn-sm {% if active_day == 'yesterday' %}btn-primary{% else %}btn-outline-secondary{% endif %}"
-          >Yesterday</a
+          onclick="handleScrapeClick(this)"
         >
+          <span class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+          <span class="button-text">Yesterday</span>
+        </a>
       </div>
 
       <div class="row mb-3">
@@ -194,6 +202,22 @@
     </div>
 
     <script>
+      // Scrape button loading indicator
+      function handleScrapeClick(button) {
+        // Prevent multiple clicks
+        if (button.classList.contains('disabled')) {
+          return;
+        }
+
+        // Disable both buttons to prevent race conditions
+        document.getElementById('scrapeLastDayBtn').classList.add('disabled');
+        document.getElementById('scrapeYesterdayBtn').classList.add('disabled');
+
+        // Show spinner in the clicked button
+        button.querySelector('.spinner-border').classList.remove('d-none');
+        button.querySelector('.button-text').textContent = 'Loading...';
+      }
+
       // Search functionality
       document
         .getElementById("searchInput")
