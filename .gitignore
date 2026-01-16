@@ -1,0 +1,18 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+
+# Databases
+*.db
+instance/
+
+# Logs
+*.log
+
+# Data files
+mutualfund_data.json
