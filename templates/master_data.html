@@ -74,9 +74,12 @@
                       Edit
                     </button>
                     <a
-                      href="/delete_master_data/{{ item.id }}"
+                      href="#"
                       class="btn btn-danger btn-sm"
-                      onclick="return confirm('Are you sure you want to delete this item?')">
+                      data-bs-toggle="modal"
+                      data-bs-target="#deleteConfirmModal"
+                      data-delete-url="/delete_master_data/{{ item.id }}"
+                    >
                       Delete
                     </a>
                   </td>
@@ -230,5 +233,7 @@
         if (editModal) editModal.show();
       }
     </script>
+
+    {% include '_delete_modal.html' %}
   </body>
 </html>
