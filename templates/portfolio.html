@@ -129,9 +129,11 @@
                       Edit
                     </button>
                     <a
-                      href="/delete_portfolio/{{ item.id }}"
+                      href="#"
                       class="btn btn-danger btn-sm"
-                      onclick="return confirm('Are you sure you want to delete this item?')"
+                      data-bs-toggle="modal"
+                      data-bs-target="#deleteConfirmModal"
+                      data-delete-url="/delete_portfolio/{{ item.id }}"
                       >Delete</a
                     >
                   </td>
@@ -166,6 +168,8 @@
           </div>
         </div>
       </div>
+
+    {% include '_delete_modal.html' %}
     </div>
 
     <!-- Add success/error message container -->

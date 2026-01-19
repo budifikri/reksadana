@@ -1,0 +1,41 @@
+<!-- Delete Confirmation Modal -->
+<div class="modal fade" id="deleteConfirmModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Confirm Deletion</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+        ></button>
+      </div>
+      <div class="modal-body">
+        Are you sure you want to delete this item?
+      </div>
+      <div class="modal-footer">
+        <button
+          type="button"
+          class="btn btn-secondary"
+          data-bs-dismiss="modal"
+        >
+          Cancel
+        </button>
+        <a href="#" id="deleteConfirmBtn" class="btn btn-danger">Delete</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Delete confirmation modal logic
+  const deleteModalEl = document.getElementById("deleteConfirmModal");
+  if (deleteModalEl) {
+    deleteModalEl.addEventListener("show.bs.modal", function (event) {
+      const button = event.relatedTarget;
+      const deleteUrl = button.dataset.deleteUrl;
+      const deleteBtn = document.getElementById("deleteConfirmBtn");
+      deleteBtn.href = deleteUrl;
+    });
+  }
+</script>
