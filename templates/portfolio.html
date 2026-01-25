@@ -128,12 +128,14 @@
                       onclick="openEditModal(this)">
                       Edit
                     </button>
-                    <a
-                      href="/delete_portfolio/{{ item.id }}"
+                    <button
+                      type="button"
                       class="btn btn-danger btn-sm"
-                      onclick="return confirm('Are you sure you want to delete this item?')"
-                      >Delete</a
-                    >
+                      data-bs-toggle="modal"
+                      data-bs-target="#deleteConfirmationModal"
+                      data-delete-url="/delete_portfolio/{{ item.id }}">
+                      Delete
+                    </button>
                   </td>
                 </tr>
                 {% endfor %}
@@ -205,8 +207,23 @@
       </div>
     </div>
 
+    <!-- Include the delete confirmation modal -->
+    {% include '_delete_modal.html' %}
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
     <script>
+      // JavaScript for Delete Confirmation Modal
+      const deleteModalEl = document.getElementById("deleteConfirmationModal");
+      if (deleteModalEl) {
+        deleteModalEl.addEventListener("show.bs.modal", function (event) {
+          const button = event.relatedTarget; // Button that triggered the modal
+          const deleteUrl = button.getAttribute("data-delete-url"); // Extract info from data-* attributes
+          const confirmDeleteButton = deleteModalEl.querySelector(
+            "#confirmDeleteButton"
+          );
+          confirmDeleteButton.href = deleteUrl; // Update the modal's delete button link
+        });
+      }
       // Debug: log portfolio data to console
         console.log({{ portfolios | tojson }});
 
