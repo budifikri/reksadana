@@ -128,12 +128,15 @@
                       onclick="openEditModal(this)">
                       Edit
                     </button>
-                    <a
-                      href="/delete_portfolio/{{ item.id }}"
+                    <button
+                      type="button"
                       class="btn btn-danger btn-sm"
-                      onclick="return confirm('Are you sure you want to delete this item?')"
-                      >Delete</a
+                      data-bs-toggle="modal"
+                      data-bs-target="#deleteConfirmationModal"
+                      data-delete-url="/delete_portfolio/{{ item.id }}"
                     >
+                      Delete
+                    </button>
                   </td>
                 </tr>
                 {% endfor %}
@@ -241,6 +244,16 @@
       const editModal = editModalEl ? new bootstrap.Modal(editModalEl) : null;
       const addModalEl = document.getElementById("addPortfolioModal");
       const addModal = addModalEl ? new bootstrap.Modal(addModalEl) : null;
+      const deleteModalEl = document.getElementById("deleteConfirmationModal");
+
+      if (deleteModalEl) {
+        deleteModalEl.addEventListener("show.bs.modal", function (event) {
+          const button = event.relatedTarget;
+          const deleteUrl = button.getAttribute("data-delete-url");
+          const confirmBtn = document.getElementById("confirmDeleteButton");
+          confirmBtn.href = deleteUrl;
+        });
+      }
 
       function openEditModal(button) {
         const id = button.dataset.id;
@@ -337,5 +350,7 @@
             });
         });
     </script>
+
+    {% include '_delete_modal.html' %}
   </body>
 </html>
