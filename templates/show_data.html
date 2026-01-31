@@ -53,20 +53,25 @@
       <p class="text-muted">Last Update: {{ last_update }}</p>
 
       <div class="mb-3">
-        <a
-          href="/scrape/last"
-          class="btn btn-sm {% if active_day == 'last' %}btn-primary{% else %}btn-outline-primary{% endif %} me-2"
-          >Last Day</a
-        >
-        <a
-          href="/scrape/yesterday"
-          class="btn btn-sm {% if active_day == 'yesterday' %}btn-primary{% else %}btn-outline-secondary{% endif %}"
-          >Yesterday</a
-        >
+        <button
+          onclick="window.location.href='/scrape/last'"
+          class="btn btn-sm btn-scrape {% if active_day == 'last' %}btn-primary{% else %}btn-outline-primary{% endif %} me-2"
+          aria-label="Scrape mutual fund data for the last business day">
+          Last Day
+        </button>
+        <button
+          onclick="window.location.href='/scrape/yesterday'"
+          class="btn btn-sm btn-scrape {% if active_day == 'yesterday' %}btn-primary{% else %}btn-outline-secondary{% endif %}"
+          aria-label="Scrape mutual fund data for yesterday">
+          Yesterday
+        </button>
       </div>
 
       <div class="row mb-3">
         <div class="col-md-4">
+          <label for="searchInput" class="visually-hidden"
+            >Search mutual funds by name</label
+          >
           <input
             type="text"
             id="searchInput"
@@ -79,44 +84,59 @@
         <table class="table table-striped table-hover">
           <thead class="table-dark sticky-header">
             <tr>
-              <th style="cursor: pointer" onclick="sortTable(0)">Name ▼</th>
+              <th
+                style="cursor: pointer"
+                onclick="sortTable(0)"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by Name">
+                Name ▼
+              </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(1)"
-                class="number-column">
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by NABUP">
                 NABUP
               </th>
-              <!-- <th
-                style="cursor: pointer"
-                onclick="sortTable(2)"
-                class="number-column">
-                Scoring 3Y
-              </th> -->
               <th
                 style="cursor: pointer"
                 onclick="sortTable(3)"
-                class="number-column">
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by 1D Return">
                 1D Return (%)
               </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(4)"
-                class="number-column">
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by 1M Return">
                 1M Return (%)
               </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(5)"
-                class="number-column">
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by 1Y Return">
                 1Y Return (%)
               </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(6)"
-                class="number-column">
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by 3Y Return">
                 3Y Return (%)
               </th>
-              <!-- <th>Action</th> -->
             </tr>
           </thead>
           <tbody id="tableBody">
@@ -124,18 +144,10 @@
             <tr>
               <td>{{ fund.name }}</td>
               <td class="number-column">{{ fund.nabup }}</td>
-              <!-- <td class="number-column">{{ fund.scoringthreeyear }}</td> -->
               <td class="number-column">{{ fund.oneday }}</td>
               <td class="number-column">{{ fund.onemonth }}</td>
               <td class="number-column">{{ fund.oneyear }}</td>
               <td class="number-column">{{ fund.threeyear }}</td>
-              <!-- <td>
-                <button
-                  class="btn btn-primary btn-sm"
-                  onclick="addToPortfolio('{{ fund.name }}', '{{ fund.nabup }}', '{{ fund.oneday }}', '{{ fund.onemonth }}', '{{ fund.oneyear }}')">
-                  Add to Portfolio
-                </button>
-              </td> -->
             </tr>
             {% endfor %}
           </tbody>
@@ -157,7 +169,7 @@
           <div class="modal-body">
             <form id="portfolioForm">
               <div class="mb-3">
-                <label class="form-label">Fund Name</label>
+                <label for="fundName" class="form-label">Fund Name</label>
                 <input
                   type="text"
                   class="form-control"
@@ -165,7 +177,7 @@
                   readonly />
               </div>
               <div class="mb-3">
-                <label class="form-label">Total Unit</label>
+                <label for="totalUnit" class="form-label">Total Unit</label>
                 <input
                   type="number"
                   class="form-control"
@@ -194,6 +206,19 @@
     </div>
 
     <script>
+      // Loading state for scrape buttons
+      document.querySelectorAll(".btn-scrape").forEach((btn) => {
+        btn.addEventListener("click", function (e) {
+          if (this.classList.contains("disabled")) {
+            e.preventDefault();
+            return;
+          }
+          const originalText = this.textContent.trim();
+          this.innerHTML = `<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> ${originalText}...`;
+          this.classList.add("disabled");
+        });
+      });
+
       // Search functionality
       document
         .getElementById("searchInput")
@@ -257,6 +282,16 @@
 
       // Initial sort by name
       sortTable(0);
+
+      // Keyboard accessibility for table headers
+      document.querySelectorAll("th[role='button']").forEach((header) => {
+        header.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            this.click();
+          }
+        });
+      });
 
       // Portfolio functionality
       let currentFundData = null;
