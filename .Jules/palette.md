@@ -1,0 +1,3 @@
+## 2026-02-01 - [Keyboard-Accessible Sortable Headers]
+**Learning:** Custom interactive elements like sortable table headers need explicit `role="button"`, `tabindex="0"`, and `keydown` event listeners for 'Enter' and 'Space' keys to be accessible to keyboard users. Using `aria-sort` and `aria-label` is crucial for providing state information to screen readers. Conventional arrow usage is ▲ for ascending and ▼ for descending.
+**Action:** Always include ARIA roles, tabindex, and keyboard listeners when making non-button elements interactive. Use scoped JS selectors to avoid affecting other tables.

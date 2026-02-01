@@ -67,6 +67,7 @@
 
       <div class="row mb-3">
         <div class="col-md-4">
+          <label for="searchInput" class="visually-hidden">Search by name</label>
           <input
             type="text"
             id="searchInput"
@@ -79,40 +80,72 @@
         <table class="table table-striped table-hover">
           <thead class="table-dark sticky-header">
             <tr>
-              <th style="cursor: pointer" onclick="sortTable(0)">Name ▼</th>
+              <th
+                style="cursor: pointer"
+                onclick="sortTable(0)"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();sortTable(0)}"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by Name">
+                Name
+              </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(1)"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();sortTable(1)}"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by NABUP"
                 class="number-column">
                 NABUP
               </th>
               <!-- <th
                 style="cursor: pointer"
                 onclick="sortTable(2)"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();sortTable(2)}"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by Scoring 3Y"
                 class="number-column">
                 Scoring 3Y
               </th> -->
               <th
                 style="cursor: pointer"
                 onclick="sortTable(3)"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();sortTable(3)}"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by 1D Return"
                 class="number-column">
                 1D Return (%)
               </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(4)"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();sortTable(4)}"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by 1M Return"
                 class="number-column">
                 1M Return (%)
               </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(5)"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();sortTable(5)}"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by 1Y Return"
                 class="number-column">
                 1Y Return (%)
               </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(6)"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();sortTable(6)}"
+                role="button"
+                tabindex="0"
+                aria-label="Sort by 3Y Return"
                 class="number-column">
                 3Y Return (%)
               </th>
@@ -211,7 +244,7 @@
 
       // Sorting functionality
       let sortDirection = 1; // 1 for ascending, -1 for descending
-      let lastSortedColumn = 0;
+      let lastSortedColumn = -1;
 
       function sortTable(columnIndex) {
         const tbody = document.getElementById("tableBody");
@@ -225,15 +258,19 @@
           lastSortedColumn = columnIndex;
         }
 
-        // Update sort arrows in header
-        const headers = document.querySelectorAll("th");
-        headers.forEach(
-          (header) =>
-            (header.textContent = header.textContent
-              .replace(" ▼", "")
-              .replace(" ▲", ""))
+        // Update sort arrows and ARIA in header
+        const headers = tbody.closest("table").querySelectorAll("thead th");
+        headers.forEach((header) => {
+          header.textContent = header.textContent
+            .replace(" ▼", "")
+            .replace(" ▲", "");
+          header.removeAttribute("aria-sort");
+        });
+        headers[columnIndex].textContent += sortDirection === 1 ? " ▲" : " ▼";
+        headers[columnIndex].setAttribute(
+          "aria-sort",
+          sortDirection === 1 ? "ascending" : "descending"
         );
-        headers[columnIndex].textContent += sortDirection === 1 ? " ▼" : " ▲";
 
         // Sort rows
         rows.sort((a, b) => {
