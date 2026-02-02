@@ -67,6 +67,7 @@
 
       <div class="row mb-3">
         <div class="col-md-4">
+          <label for="searchInput" class="form-label visually-hidden">Search by name</label>
           <input
             type="text"
             id="searchInput"
@@ -79,44 +80,57 @@
         <table class="table table-striped table-hover">
           <thead class="table-dark sticky-header">
             <tr>
-              <th style="cursor: pointer" onclick="sortTable(0)">Name ▼</th>
+              <th scope="col" style="cursor: pointer" onclick="sortTable(0)" tabindex="0" role="button" aria-label="Sort by Name">Name</th>
               <th
+                scope="col"
                 style="cursor: pointer"
                 onclick="sortTable(1)"
-                class="number-column">
+                class="number-column"
+                tabindex="0"
+                role="button"
+                aria-label="Sort by NABUP">
                 NABUP
               </th>
-              <!-- <th
+              <th
+                scope="col"
                 style="cursor: pointer"
                 onclick="sortTable(2)"
-                class="number-column">
-                Scoring 3Y
-              </th> -->
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(3)"
-                class="number-column">
+                class="number-column"
+                tabindex="0"
+                role="button"
+                aria-label="Sort by 1D Return">
                 1D Return (%)
               </th>
               <th
+                scope="col"
                 style="cursor: pointer"
-                onclick="sortTable(4)"
-                class="number-column">
+                onclick="sortTable(3)"
+                class="number-column"
+                tabindex="0"
+                role="button"
+                aria-label="Sort by 1M Return">
                 1M Return (%)
               </th>
               <th
+                scope="col"
                 style="cursor: pointer"
-                onclick="sortTable(5)"
-                class="number-column">
+                onclick="sortTable(4)"
+                class="number-column"
+                tabindex="0"
+                role="button"
+                aria-label="Sort by 1Y Return">
                 1Y Return (%)
               </th>
               <th
+                scope="col"
                 style="cursor: pointer"
-                onclick="sortTable(6)"
-                class="number-column">
+                onclick="sortTable(5)"
+                class="number-column"
+                tabindex="0"
+                role="button"
+                aria-label="Sort by 3Y Return">
                 3Y Return (%)
               </th>
-              <!-- <th>Action</th> -->
             </tr>
           </thead>
           <tbody id="tableBody">
@@ -210,10 +224,11 @@
         });
 
       // Sorting functionality
-      let sortDirection = 1; // 1 for ascending, -1 for descending
+      let sortDirection = -1; // Set to -1 so first call to sortTable(0) toggles it to 1 (ascending)
       let lastSortedColumn = 0;
 
       function sortTable(columnIndex) {
+        const table = document.querySelector("table");
         const tbody = document.getElementById("tableBody");
         const rows = Array.from(tbody.getElementsByTagName("tr"));
 
@@ -225,15 +240,18 @@
           lastSortedColumn = columnIndex;
         }
 
-        // Update sort arrows in header
-        const headers = document.querySelectorAll("th");
-        headers.forEach(
-          (header) =>
-            (header.textContent = header.textContent
-              .replace(" ▼", "")
-              .replace(" ▲", ""))
-        );
-        headers[columnIndex].textContent += sortDirection === 1 ? " ▼" : " ▲";
+        // Update sort arrows and aria-sort in header
+        const headers = table.querySelectorAll("thead th");
+        headers.forEach((header, index) => {
+          // Remove existing arrows
+          header.textContent = header.textContent.replace(" ▼", "").replace(" ▲", "");
+          header.removeAttribute("aria-sort");
+
+          if (index === columnIndex) {
+            header.textContent += sortDirection === 1 ? " ▲" : " ▼";
+            header.setAttribute("aria-sort", sortDirection === 1 ? "ascending" : "descending");
+          }
+        });
 
         // Sort rows
         rows.sort((a, b) => {
@@ -255,7 +273,17 @@
         rows.forEach((row) => tbody.appendChild(row));
       }
 
-      // Initial sort by name
+      // Add keyboard support for sorting
+      document.querySelectorAll("thead th[role='button']").forEach((header) => {
+        header.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            header.click();
+          }
+        });
+      });
+
+      // Initial sort by name (Ascending)
       sortTable(0);
 
       // Portfolio functionality
