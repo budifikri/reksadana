@@ -55,11 +55,13 @@
       <div class="mb-3">
         <a
           href="/scrape/last"
+          onclick="startScrape(this)"
           class="btn btn-sm {% if active_day == 'last' %}btn-primary{% else %}btn-outline-primary{% endif %} me-2"
           >Last Day</a
         >
         <a
           href="/scrape/yesterday"
+          onclick="startScrape(this)"
           class="btn btn-sm {% if active_day == 'yesterday' %}btn-primary{% else %}btn-outline-secondary{% endif %}"
           >Yesterday</a
         >
@@ -71,7 +73,8 @@
             type="text"
             id="searchInput"
             class="form-control"
-            placeholder="Search by name..." />
+            placeholder="Search by name..."
+            aria-label="Search mutual funds by name" />
         </div>
       </div>
 
@@ -79,44 +82,12 @@
         <table class="table table-striped table-hover">
           <thead class="table-dark sticky-header">
             <tr>
-              <th style="cursor: pointer" onclick="sortTable(0)">Name ▼</th>
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(1)"
-                class="number-column">
-                NABUP
-              </th>
-              <!-- <th
-                style="cursor: pointer"
-                onclick="sortTable(2)"
-                class="number-column">
-                Scoring 3Y
-              </th> -->
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(3)"
-                class="number-column">
-                1D Return (%)
-              </th>
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(4)"
-                class="number-column">
-                1M Return (%)
-              </th>
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(5)"
-                class="number-column">
-                1Y Return (%)
-              </th>
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(6)"
-                class="number-column">
-                3Y Return (%)
-              </th>
-              <!-- <th>Action</th> -->
+              <th style="cursor: pointer" onclick="sortTable(0)" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' ') sortTable(0)" aria-label="Sort by Name">Name</th>
+              <th style="cursor: pointer" onclick="sortTable(1)" class="number-column" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' ') sortTable(1)" aria-label="Sort by NABUP">NABUP</th>
+              <th style="cursor: pointer" onclick="sortTable(3)" class="number-column" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' ') sortTable(3)" aria-label="Sort by 1D Return">1D Return (%)</th>
+              <th style="cursor: pointer" onclick="sortTable(4)" class="number-column" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' ') sortTable(4)" aria-label="Sort by 1M Return">1M Return (%)</th>
+              <th style="cursor: pointer" onclick="sortTable(5)" class="number-column" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' ') sortTable(5)" aria-label="Sort by 1Y Return">1Y Return (%)</th>
+              <th style="cursor: pointer" onclick="sortTable(6)" class="number-column" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' ') sortTable(6)" aria-label="Sort by 3Y Return">3Y Return (%)</th>
             </tr>
           </thead>
           <tbody id="tableBody">
@@ -194,6 +165,12 @@
     </div>
 
     <script>
+      function startScrape(btn) {
+        btn.classList.add("disabled");
+        btn.innerHTML =
+          '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Scraping...';
+      }
+
       // Search functionality
       document
         .getElementById("searchInput")
@@ -211,7 +188,7 @@
 
       // Sorting functionality
       let sortDirection = 1; // 1 for ascending, -1 for descending
-      let lastSortedColumn = 0;
+      let lastSortedColumn = -1;
 
       function sortTable(columnIndex) {
         const tbody = document.getElementById("tableBody");
@@ -227,13 +204,17 @@
 
         // Update sort arrows in header
         const headers = document.querySelectorAll("th");
-        headers.forEach(
-          (header) =>
-            (header.textContent = header.textContent
-              .replace(" ▼", "")
-              .replace(" ▲", ""))
+        headers.forEach((header) => {
+          header.textContent = header.textContent
+            .replace(" ▲", "")
+            .replace(" ▼", "");
+          header.removeAttribute("aria-sort");
+        });
+        headers[columnIndex].textContent += sortDirection === 1 ? " ▲" : " ▼";
+        headers[columnIndex].setAttribute(
+          "aria-sort",
+          sortDirection === 1 ? "ascending" : "descending"
         );
-        headers[columnIndex].textContent += sortDirection === 1 ? " ▼" : " ▲";
 
         // Sort rows
         rows.sort((a, b) => {

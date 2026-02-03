@@ -1,0 +1,3 @@
+## 2026-02-03 - [Accessible Table Sorting]
+**Learning:** Native table headers (`<th>`) are not interactive by default. To make them accessible for keyboard users, they require `role="button"`, `tabindex="0"`, and explicit `keydown` event listeners for 'Enter' and 'Space' keys. Additionally, using standard Unicode arrows (▲ U+25B2 for Ascending, ▼ U+25BC for Descending) and `aria-sort` attributes provides a consistent and accessible experience for screen reader users.
+**Action:** Always include ARIA roles and keyboard listeners when implementing custom interactive elements like sortable table headers.
