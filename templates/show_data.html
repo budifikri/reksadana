@@ -67,6 +67,7 @@
 
       <div class="row mb-3">
         <div class="col-md-4">
+          <label for="searchInput" class="visually-hidden">Search by name</label>
           <input
             type="text"
             id="searchInput"
@@ -79,11 +80,14 @@
         <table class="table table-striped table-hover">
           <thead class="table-dark sticky-header">
             <tr>
-              <th style="cursor: pointer" onclick="sortTable(0)">Name ▼</th>
+              <th style="cursor: pointer" onclick="sortTable(0)" role="button" tabindex="0" aria-sort="ascending">Name ▲</th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(1)"
-                class="number-column">
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-sort="none">
                 NABUP
               </th>
               <!-- <th
@@ -95,25 +99,37 @@
               <th
                 style="cursor: pointer"
                 onclick="sortTable(3)"
-                class="number-column">
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-sort="none">
                 1D Return (%)
               </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(4)"
-                class="number-column">
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-sort="none">
                 1M Return (%)
               </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(5)"
-                class="number-column">
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-sort="none">
                 1Y Return (%)
               </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(6)"
-                class="number-column">
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-sort="none">
                 3Y Return (%)
               </th>
               <!-- <th>Action</th> -->
@@ -210,7 +226,7 @@
         });
 
       // Sorting functionality
-      let sortDirection = 1; // 1 for ascending, -1 for descending
+      let sortDirection = -1; // Will be toggled to 1 (ascending) on first call to sortTable(0)
       let lastSortedColumn = 0;
 
       function sortTable(columnIndex) {
@@ -225,15 +241,20 @@
           lastSortedColumn = columnIndex;
         }
 
-        // Update sort arrows in header
+        // Update sort arrows and aria-sort in header
         const headers = document.querySelectorAll("th");
-        headers.forEach(
-          (header) =>
-            (header.textContent = header.textContent
-              .replace(" ▼", "")
-              .replace(" ▲", ""))
-        );
-        headers[columnIndex].textContent += sortDirection === 1 ? " ▼" : " ▲";
+        headers.forEach((header, index) => {
+          // Remove existing arrows
+          header.textContent = header.textContent.replace(" ▲", "").replace(" ▼", "");
+
+          if (index === columnIndex) {
+            const isAsc = sortDirection === 1;
+            header.textContent += isAsc ? " ▲" : " ▼";
+            header.setAttribute("aria-sort", isAsc ? "ascending" : "descending");
+          } else {
+            header.setAttribute("aria-sort", "none");
+          }
+        });
 
         // Sort rows
         rows.sort((a, b) => {
@@ -257,6 +278,16 @@
 
       // Initial sort by name
       sortTable(0);
+
+      // Add keyboard support for table headers
+      document.querySelectorAll('th[role="button"]').forEach(header => {
+        header.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            this.click();
+          }
+        });
+      });
 
       // Portfolio functionality
       let currentFundData = null;
