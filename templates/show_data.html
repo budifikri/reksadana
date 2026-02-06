@@ -55,18 +55,19 @@
       <div class="mb-3">
         <a
           href="/scrape/last"
-          class="btn btn-sm {% if active_day == 'last' %}btn-primary{% else %}btn-outline-primary{% endif %} me-2"
+          class="btn btn-sm scrape-btn {% if active_day == 'last' %}btn-primary{% else %}btn-outline-primary{% endif %} me-2"
           >Last Day</a
         >
         <a
           href="/scrape/yesterday"
-          class="btn btn-sm {% if active_day == 'yesterday' %}btn-primary{% else %}btn-outline-secondary{% endif %}"
+          class="btn btn-sm scrape-btn {% if active_day == 'yesterday' %}btn-primary{% else %}btn-outline-secondary{% endif %}"
           >Yesterday</a
         >
       </div>
 
       <div class="row mb-3">
         <div class="col-md-4">
+          <label for="searchInput" class="visually-hidden">Search mutual funds by name</label>
           <input
             type="text"
             id="searchInput"
@@ -79,47 +80,68 @@
         <table class="table table-striped table-hover">
           <thead class="table-dark sticky-header">
             <tr>
-              <th style="cursor: pointer" onclick="sortTable(0)">Name ▼</th>
+              <th style="cursor: pointer" onclick="sortTable(0)" role="button" tabindex="0" aria-sort="none" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">Name <span class="sort-icon"></span></th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(1)"
-                class="number-column">
-                NABUP
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-sort="none"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+                NABUP <span class="sort-icon"></span>
               </th>
-              <!-- <th
+              <th
                 style="cursor: pointer"
                 onclick="sortTable(2)"
-                class="number-column">
-                Scoring 3Y
-              </th> -->
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-sort="none"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+                1D Return (%) <span class="sort-icon"></span>
+              </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(3)"
-                class="number-column">
-                1D Return (%)
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-sort="none"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+                1M Return (%) <span class="sort-icon"></span>
               </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(4)"
-                class="number-column">
-                1M Return (%)
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-sort="none"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+                1Y Return (%) <span class="sort-icon"></span>
               </th>
               <th
                 style="cursor: pointer"
                 onclick="sortTable(5)"
-                class="number-column">
-                1Y Return (%)
+                class="number-column"
+                role="button"
+                tabindex="0"
+                aria-sort="none"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+                3Y Return (%) <span class="sort-icon"></span>
               </th>
-              <th
-                style="cursor: pointer"
-                onclick="sortTable(6)"
-                class="number-column">
-                3Y Return (%)
-              </th>
-              <!-- <th>Action</th> -->
             </tr>
           </thead>
           <tbody id="tableBody">
+            {% if not mutual_funds %}
+            <tr>
+              <td colspan="6" class="text-center py-4">
+                <p class="text-muted mb-3">No mutual fund data available.</p>
+                <a href="/scrape/last" class="btn btn-primary btn-sm scrape-btn">Fetch Data Now</a>
+              </td>
+            </tr>
+            {% endif %}
             {% for fund in mutual_funds %}
             <tr>
               <td>{{ fund.name }}</td>
@@ -194,6 +216,14 @@
     </div>
 
     <script>
+      // Scrape buttons loading state
+      document.querySelectorAll('.scrape-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+          this.classList.add('disabled');
+          this.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Scraping...';
+        });
+      });
+
       // Search functionality
       document
         .getElementById("searchInput")
@@ -216,6 +246,7 @@
       function sortTable(columnIndex) {
         const tbody = document.getElementById("tableBody");
         const rows = Array.from(tbody.getElementsByTagName("tr"));
+        const headers = document.querySelectorAll("thead th");
 
         // Update sort direction
         if (lastSortedColumn === columnIndex) {
@@ -225,15 +256,17 @@
           lastSortedColumn = columnIndex;
         }
 
-        // Update sort arrows in header
-        const headers = document.querySelectorAll("th");
-        headers.forEach(
-          (header) =>
-            (header.textContent = header.textContent
-              .replace(" ▼", "")
-              .replace(" ▲", ""))
-        );
-        headers[columnIndex].textContent += sortDirection === 1 ? " ▼" : " ▲";
+        // Update sort arrows and aria-sort in header
+        headers.forEach((header, index) => {
+          const icon = header.querySelector(".sort-icon");
+          if (index === columnIndex) {
+            header.setAttribute("aria-sort", sortDirection === 1 ? "ascending" : "descending");
+            if (icon) icon.textContent = sortDirection === 1 ? " ▲" : " ▼";
+          } else {
+            header.setAttribute("aria-sort", "none");
+            if (icon) icon.textContent = "";
+          }
+        });
 
         // Sort rows
         rows.sort((a, b) => {
